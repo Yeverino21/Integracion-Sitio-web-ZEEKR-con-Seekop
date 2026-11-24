@@ -1,0 +1,1 @@
+import{k as o,av as c}from"./BzbDhCb8.js";const s=()=>{const a=c(),u=o(()=>a.public.countryName==="australia"),n=o(()=>a.public.countryName==="thailand"),i=o(()=>a.public.countryName==="mexico");o(()=>a.public.countryName==="malaysia");const t=o(()=>a.public.countryName==="hongkong");return u.value||n.value||i.value||t.value};export{s as u};

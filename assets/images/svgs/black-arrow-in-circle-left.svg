@@ -1,0 +1,22 @@
+<svg
+  width="40"
+  height="40"
+  viewBox="0 0 40 40"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <circle
+    cx="20"
+    cy="20"
+    r="19.25"
+    transform="matrix(-1 0 0 1 40 0)"
+    stroke="#121215"
+    stroke-width="1.5"
+  />
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M14.479 18.8005L19.1155 14.1641L20.294 15.3426L16.4725 19.1641H26.666V20.8307H16.5093L20.294 24.6154L19.1155 25.7939L14.479 21.1575L13.3005 19.979L14.479 18.8005Z"
+    fill="#121215"
+  />
+</svg>

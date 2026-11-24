@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+<circle opacity="0.25" cx="24" cy="24" r="16.5" stroke="#FFF4E2"/>
+<circle opacity="0.25" cx="24" cy="24" r="9.5" stroke="#FFF4E2"/>
+<circle cx="3" cy="3" r="3" transform="matrix(1 0 0 -1 21 27)" fill="#FFF4E2"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M47 23.9999C47 36.7024 36.7025 46.9999 24 46.9999C11.2975 46.9999 1 36.7024 1 23.9999C1 12.3141 9.71494 2.66377 21 1.19375V0.185547C9.16107 1.66184 0 11.761 0 23.9999C0 37.2547 10.7452 47.9999 24 47.9999C37.2548 47.9999 48 37.2547 48 23.9999C48 11.761 38.8389 1.66184 27 0.185547V1.19375C38.2851 2.66377 47 12.3141 47 23.9999Z" fill="#FFF4E2"/>
+<path d="M24 24V0" stroke="#FFF4E2"/>
+<path opacity="0.3" fill-rule="evenodd" clip-rule="evenodd" d="M24 0V24H48C48 10.7452 37.2548 0 24 0Z" fill="url(#paint0_linear_979_4916)"/>
+<defs>
+<linearGradient id="paint0_linear_979_4916" x1="24" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF4E2"/>
+<stop offset="1" stop-color="#FFF4E2" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

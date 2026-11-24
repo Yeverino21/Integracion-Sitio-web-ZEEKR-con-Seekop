@@ -1,0 +1,48 @@
+.button-customizable {
+    align-items: center;
+    background: transparent;
+    border: 1.5px solid #fff;
+    border-radius: 3px;
+    color: #fff;
+    cursor: pointer;
+    display: inline-flex;
+    height: 48px;
+    justify-content: center;
+    outline: 0;
+    padding: 13px 24px;
+    width: 100%
+}
+
+.button-customizable.dark {
+    border-color: #121215;
+    color: #121215
+}
+
+.button-customizable.solid-white {
+    background-color: #fff;
+    color: #24292b
+}
+
+.button-customizable.solid-white:hover {
+    background: #e9eaea
+}
+
+.button-customizable.solid-dark {
+    background-color: var(--primary-black-color);
+    border: 1.5px solid var(--primary-black-color);
+    color: var(--text-color-color-white)
+}
+
+.button-customizable:hover {
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px)
+}
+
+@media screen and (min-width:576px) {
+    .button-customizable {
+        width: auto
+    }
+    .zk-btn-filled-dark{
+        width: auto;
+    }
+}

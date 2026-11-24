@@ -1,0 +1,377 @@
+.calculator-wrapper{
+    padding: 0 50px 50px;
+    color: #ed8733;
+}
+.calculator-title{
+  margin: 2.3rem auto 1.5rem;
+  color: #000;
+  font-size: 24px;
+  line-height: 24px;
+  text-align: center;
+  font-weight: 500;
+  font-family: "ZeekrHeadline", "Arial", sans-serif;
+}
+.calculator-subtitle{
+  margin-bottom: 2rem;
+  color: #000;
+  font-size: 31px;
+  line-height: 36px;
+  font-weight: 500;
+  font-family: "ZeekrHeadline", "Arial", sans-serif;
+}
+
+.calculator-description{
+  font-size: 16px;
+  margin-bottom: 1rem;
+  color: #000;
+  line-height: 27px;
+}
+.calculator-container-range{
+  z-index: 6;
+}
+.range-wrapper{
+  position: relative;
+  padding-top: 13px;
+}
+
+/* Range */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+  height: 10px;
+  background: repeating-linear-gradient(to left, #ed8733 0, #ed8733 1px, transparent 0, transparent 5px);
+}
+
+/* Thumb: webkit */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 30px;
+  width: 30px;
+  
+  background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDIyLjEuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkViZW5lXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAzNiAzNiIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMzYgMzY7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojMDEyQzVGO30KCS5zdDF7ZmlsbDojRkZGRkZGO30KPC9zdHlsZT4KPGc+Cgk8Y2lyY2xlIGNsYXNzPSJzdDAiIGN4PSIxOCIgY3k9IjE4IiByPSIxOCIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTE4LDMuOWM3LjgsMCwxNC4xLDYuMywxNC4xLDE0LjFTMjUuOCwzMi4xLDE4LDMyLjFTMy45LDI1LjgsMy45LDE4UzEwLjIsMy45LDE4LDMuOSBNMTgsMi4xCgkJQzkuMywyLjEsMi4xLDkuMywyLjEsMThTOS4zLDMzLjksMTgsMzMuOVMzMy45LDI2LjcsMzMuOSwxOFMyNi43LDIuMSwxOCwyLjFMMTgsMi4xeiIvPgo8L2c+CjxnPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTkuNCwxOGw2LjIsNC45di05LjhMOS40LDE4eiIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTIwLjUsMTMuMXY5LjhsNi4yLTQuOUwyMC41LDEzLjF6Ii8+CjwvZz4KPC9zdmc+Cg==');
+  background-color: red; 
+  background-size: cover;
+  border-radius: 50%;
+  border: 0;
+  margin-top: -2px;
+}
+
+/* Thumb: Firefox */
+input[type="range"]::-moz-range-thumb {
+  height: 30px;
+  width: 30px;
+  background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDIyLjEuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkViZW5lXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAzNiAzNiIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMzYgMzY7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojMDEyQzVGO30KCS5zdDF7ZmlsbDojRkZGRkZGO30KPC9zdHlsZT4KPGc+Cgk8Y2lyY2xlIGNsYXNzPSJzdDAiIGN4PSIxOCIgY3k9IjE4IiByPSIxOCIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTE4LDMuOWM3LjgsMCwxNC4xLDYuMywxNC4xLDE0LjFTMjUuOCwzMi4xLDE4LDMyLjFTMy45LDI1LjgsMy45LDE4UzEwLjIsMy45LDE4LDMuOSBNMTgsMi4xCgkJQzkuMywyLjEsMi4xLDkuMywyLjEsMThTOS4zLDMzLjksMTgsMzMuOVMzMy45LDI2LjcsMzMuOSwxOFMyNi43LDIuMSwxOCwyLjFMMTgsMi4xeiIvPgo8L2c+CjxnPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTkuNCwxOGw2LjIsNC45di05LjhMOS40LDE4eiIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTIwLjUsMTMuMXY5LjhsNi4yLTQuOUwyMC41LDEzLjF6Ii8+CjwvZz4KPC9zdmc+Cg==');
+  background-size: cover;
+  border-radius: 50%;
+  border: 0;
+  transition: .2s ease-in-out;
+  /*  rotate thumb  */
+  transform: rotateZ(var(--thumb-rotate, 0deg));
+}
+
+.range {
+    margin-top: 30px;
+    width: 100%;
+    z-index: 3;
+    position: relative;
+}
+
+.calculator-km-selected{
+    left: 2px;
+    top: -17px;
+    position: absolute;
+    font-size: 14px;
+    font-family: "ZeekrHeadline", "Arial", sans-serif;
+    font-weight: bold;
+    line-height: 27px;
+    white-space: nowrap;
+}
+
+.calculator-min-max{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.calculator-min-max div{
+    position: relative;
+    display: block;
+    width: 65px;
+    background: #f5f5f5;
+    border-radius: 50px;
+    text-align: center;
+    font-weight: 600;
+    color: #fff;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+.calculator-min-max div p{
+    padding: 3px 0;
+    color: #bfbfbf;
+    margin: 0;
+}
+.calculator-container-results{
+  display: flex;
+  flex-direction: column;
+  padding: 35px 0;
+}
+.calculator-info{
+  min-height: 240px;
+}
+.calculator-info .divider{
+  padding-left: 10px;
+  border-left: 1px solid #ed8733;
+}
+.calculator-info .divider.month-data{
+  margin-top: 30px;
+}
+.calculator-info h4{
+  font-family: "ZeekrHeadline", "Arial", sans-serif;
+  margin: 0;
+  font-size: 45px;
+  line-height: 45px;
+  font-weight: 500;
+}
+.calculator-info h4.per-month{
+  margin-top: 20px;
+}
+.calculator-info p{
+  font-family: "ZeekrHeadline", "Arial", sans-serif;
+  font-size: 18px;
+  line-height: 20px;
+}
+.calculator-info h5{
+  font-size: 24px;
+  line-height: 28px;
+}
+.calculator-info div .disclaimer{
+  font-size: 14px;
+  line-height: 17px;
+  color: #8a8a8a;
+    font-weight: 600;
+}
+.calculator-img{
+  margin: -10% auto;
+  z-index: 2;
+  width: 85%;
+}
+.calculator-costos{
+  margin: 25px 0;
+  text-align: center;
+  display: none;
+}
+.calculator-costos.mobile{
+  display: flex;
+}
+.calculator-costos h2{
+  font-size: 24px;
+  line-height: 58px;
+  font-family: "ZeekrHeadline", "Arial", sans-serif;
+  font-weight: 500;
+}
+.calculator-costos h3{
+  font-size: 14px;
+  line-height: 7px;
+  color: #8a8a8a;
+}
+.calculator-costos p{
+  font-size: 24px;
+  line-height: 28px;
+  color: #000;
+}
+@media (min-width: 768px){
+    input[type="range"] {
+        height: 25px;
+    }
+
+/* Thumb: webkit */
+input[type="range"]::-webkit-slider-thumb {
+  height: 60px;
+  width: 60px;
+  background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDIyLjEuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkViZW5lXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAzNiAzNiIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMzYgMzY7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojMDEyQzVGO30KCS5zdDF7ZmlsbDojRkZGRkZGO30KPC9zdHlsZT4KPGc+Cgk8Y2lyY2xlIGNsYXNzPSJzdDAiIGN4PSIxOCIgY3k9IjE4IiByPSIxOCIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTE4LDMuOWM3LjgsMCwxNC4xLDYuMywxNC4xLDE0LjFTMjUuOCwzMi4xLDE4LDMyLjFTMy45LDI1LjgsMy45LDE4UzEwLjIsMy45LDE4LDMuOSBNMTgsMi4xCgkJQzkuMywyLjEsMi4xLDkuMywyLjEsMThTOS4zLDMzLjksMTgsMzMuOVMzMy45LDI2LjcsMzMuOSwxOFMyNi43LDIuMSwxOCwyLjFMMTgsMi4xeiIvPgo8L2c+CjxnPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTkuNCwxOGw2LjIsNC45di05LjhMOS40LDE4eiIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTIwLjUsMTMuMXY5LjhsNi4yLTQuOUwyMC41LDEzLjF6Ii8+CjwvZz4KPC9zdmc+Cg==');
+  background-size: cover;
+  border-radius: 50%;
+  border: 0;
+  margin-top: -2px;
+}
+  .range-wrapper {
+    padding-top: 73px;
+  }
+  .calculator-km-selected{
+    left: 2px;
+    top: 17px;
+    font-size: 44px;  
+    font-weight: bold;
+    line-height: 27px;
+    white-space: nowrap;
+}
+
+    .calculator-costos.mobile {
+        display: flex;
+    }
+    .calculator-costos.desktop {
+        display: none;
+    }
+  .calculator-wrapper{
+    flex-direction: row;
+    max-width: 1250px;
+    margin: 0 auto;
+  }
+
+  .calculator-title{
+    font-size: 68px;
+    line-height: 44px;
+    margin: 7rem auto 4.5rem;
+  }
+  .calculator-subtitle{
+    font-size: 75px;
+    font-weight: 600;
+    line-height: 74px;
+  }
+  .calculator-container-results{
+    padding-top: 50px;
+  }
+  .calculator-description{
+    font-size: 46px;
+    margin-bottom: 1rem;
+    color: #000;
+    line-height: 57px;
+  }
+  .calculator-img{
+    width: 95%;
+    margin: -12% 0 0 -20px;
+  }
+  .calculator-info {
+    min-height: 510px;
+  }
+  .calculator-info p{
+    font-size: 48px;
+    line-height: 50px;
+  }
+  .calculator-info h4{
+    font-size: 90px;
+    line-height: 64px;
+    margin-top: 20px;
+  }
+  .calculator-info h5{
+    font-size: 36px;
+    margin-top: 20px;
+    font-size: 26px;
+  }
+  .calculator-info div .disclaimer{
+    font-size: 28px;
+    line-height: 29px;
+    color: #8a8a8a;
+    font-weight: 600;
+  }
+  .calculator-costos h2{
+    font-size: 60px;
+    
+  }
+  .calculator-costos h3 {
+    font-size: 52px;
+    line-height: 55px;
+  }
+  .calculator-costos p{
+    font-size: 58px;
+    padding-top: 15px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* .calculator-container-range{
+    flex: 0 0 41.6666666667%;
+    max-width: 41.6666666667%;
+  }
+  .calculator-container-results{
+    flex: 0 0 58.3333333333%;
+    max-width: 58.3333333333%;
+  } */
+
+  /* .calculator-info .divider:first-of-type{
+    margin-left: 33.3333333333%;
+  } */
+
+}
+@media (min-width: 1024px){
+input[type="range"] {
+        height: 10px;
+    }
+    .calculator-km-selected{
+      font-size: 36px;
+    }
+/* Thumb: webkit */
+input[type="range"]::-webkit-slider-thumb {
+  height: 30px;
+  width: 30px;
+  background-image: url('data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDIyLjEuMCwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkViZW5lXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCAzNiAzNiIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMzYgMzY7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPHN0eWxlIHR5cGU9InRleHQvY3NzIj4KCS5zdDB7ZmlsbDojMDEyQzVGO30KCS5zdDF7ZmlsbDojRkZGRkZGO30KPC9zdHlsZT4KPGc+Cgk8Y2lyY2xlIGNsYXNzPSJzdDAiIGN4PSIxOCIgY3k9IjE4IiByPSIxOCIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTE4LDMuOWM3LjgsMCwxNC4xLDYuMywxNC4xLDE0LjFTMjUuOCwzMi4xLDE4LDMyLjFTMy45LDI1LjgsMy45LDE4UzEwLjIsMy45LDE4LDMuOSBNMTgsMi4xCgkJQzkuMywyLjEsMi4xLDkuMywyLjEsMThTOS4zLDMzLjksMTgsMzMuOVMzMy45LDI2LjcsMzMuOSwxOFMyNi43LDIuMSwxOCwyLjFMMTgsMi4xeiIvPgo8L2c+CjxnPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTkuNCwxOGw2LjIsNC45di05LjhMOS40LDE4eiIvPgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTIwLjUsMTMuMXY5LjhsNi4yLTQuOUwyMC41LDEzLjF6Ii8+CjwvZz4KPC9zdmc+Cg==');
+  background-size: cover;
+  border-radius: 50%;
+  border: 0;
+  margin-top: -2px;
+}
+
+  input  [type="range"]{
+    width: 85%;
+  }
+  .calculator-info div .disclaimer{
+    font-size: 14px;
+    line-height: 17px;
+    color: #8a8a8a;
+    font-weight: 600;
+  }
+  .calculator-description{
+    font-size: 18px;
+    margin-bottom: 1rem;
+    color: #000;
+    line-height: 27px;
+  }
+  .calculator-title{
+    font-size: 44px;
+    line-height: 42px;
+  }
+  .calculator-subtitle{
+    font-size: 40px;
+    line-height: 54px;
+  }
+  .calculator-info {
+    min-height: 450px;
+  }
+  .calculator-info p{
+    line-height: 27px;
+    font-size: 24px;
+  }
+  .calculator-info h4{
+    font-size: 40px;    
+    line-height: 68px;
+  }
+  .calculator-info h5{
+    font-size: 26px;
+    line-height: 28px;
+  }
+  .calculator-img {
+    width: 100%;
+    margin: -20% 0 0 -20%;
+  }
+  .calculator-costos h2{
+    font-size: 24px;
+  }
+  .calculator-costos h3{
+    font-size: 14px;
+    line-height: 17px;
+  }
+  .calculator-costos p{
+    font-size: 24px;
+  }
+  .calculator-costos.mobile {
+        display: none;
+    }
+    .calculator-costos.desktop {
+        display: flex;
+    }
+}

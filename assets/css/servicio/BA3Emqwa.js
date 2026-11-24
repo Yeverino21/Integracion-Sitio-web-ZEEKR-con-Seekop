@@ -1,0 +1,1 @@
+import{B as c,Q as d,ac as m}from"./BzbDhCb8.js";const i=[c(m,({adapter:{renderNode:l},node:r,children:s,key:o})=>{var e;const n=((e=r.meta)==null?void 0:e.reduce((a,t)=>(a[t.id]=t.value,a),{}))??{},u={href:r.url,...n};return d("a",{key:o,...u},s)})];export{i as c};
