@@ -34348,6 +34348,7 @@
         visibility: hidden;
         }
         .multisteps-form__panel.js-active {
+        position: relative;
         height: auto;
         opacity: 1;
         visibility: visible;
