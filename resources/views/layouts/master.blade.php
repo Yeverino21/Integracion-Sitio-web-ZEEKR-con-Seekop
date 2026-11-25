@@ -910,7 +910,24 @@
 
 <!-- JS -->
 <script>
+    // [CWV/LCP] Google deja de medir el LCP despues de la PRIMERA interaccion real
+    // (click / pointerdown / keydown). Si el popup se abre solo, su imagen
+    // (zeekr-x.jpg) se convierte en el elemento LCP y la metrica salta de 2.3s a 24s.
+    // Bandera: el popup solo se puede mostrar si el usuario ya interactuo de verdad.
+    // NOTA: 'mousemove' y 'scroll' NO cuentan como interaccion para LCP.
+    var usuarioInteractuo = false;
+    ["click", "pointerdown", "keydown"].forEach(function (evt) {
+      document.addEventListener(evt, function () {
+        usuarioInteractuo = true;
+      }, { passive: true });
+    });
+
     function showExitPopup() {
+      // Sin interaccion real: no se muestra (se reprograma por si luego interactua)
+      if (!usuarioInteractuo) {
+        resetInactivityTimer();
+        return;
+      }
       if (!sessionStorage.getItem("popupShown")) {
         document.getElementById("exitPopup").style.display = "flex";
         sessionStorage.setItem("popupShown", "true");
