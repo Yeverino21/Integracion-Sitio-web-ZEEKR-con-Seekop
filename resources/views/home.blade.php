@@ -392,7 +392,9 @@
                     media="(min-width: 992px)">
                 <source data-v-93c0a6d8="" srcset="{{ URL::asset('https://www.datocms-assets.com/143653/1745917602-bg.jpg') }}"
                     media="(min-width: 576px)">
-                <img data-v-93c0a6d8="" src="{{ URL::asset('https://www.datocms-assets.com/143653/1745917602-mock-up.jpg') }}"
+                {{-- [CWV] mock-up.jpg venia de datocms-assets.com sin optimizar: 1217 KB.
+                     Ya existe copia local identica (780x1688) en 182 KB. Ahorro: 1035 KB. --}}
+                <img data-v-93c0a6d8="" src="{{ URL::asset('assets/images/modelos/7X/1745917602-mock-up.jpg') }}"
                     alt="Zeekr Interlomas" loading="lazy">
             </picture>
         </figure>

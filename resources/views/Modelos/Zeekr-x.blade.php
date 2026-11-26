@@ -36141,7 +36141,9 @@
                       x-webkit-airplay="true" 
                       x5-video-player-fullscreen="false"
                       x5-video-player-type="h5"
-                        poster="https://www.datocms-assets.com/143653/1747383226-ri_bx1e_city_life_106-min.jpg?auto=format">
+                        {{-- [CWV] poster venia de datocms-assets.com: 822 KB (5120x3840).
+                         Ya existe copia local AVIF 1920x1440 (mismo 4:3) en 137 KB. Ahorro: 685 KB. --}}
+                        poster="{{ URL::asset('assets/images/home/barnner/1747383226-ri_bx1e_city_life_106-min.avif') }}">
                         <source data-v-bf75f3fa="" src="https://www.datocms-assets.com/143653/1757404106-0909screen.mp4"
                           media="(min-width: 992px)">
                         <source data-v-bf75f3fa="" src="https://www.datocms-assets.com/143653/1757404106-0909screen.mp4"
