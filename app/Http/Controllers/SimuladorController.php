@@ -143,9 +143,7 @@ class SimuladorController extends Controller
 
         $origenMap = [
             1 => 'Prueba de manejo',
-            2 => 'Configurador',
             3 => 'Simulador credito',
-            4 => 'Contacto servicio',
         ];
 
         $this->seekopService->sendProspect([
