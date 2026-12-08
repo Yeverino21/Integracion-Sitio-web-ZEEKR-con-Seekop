@@ -5,6 +5,22 @@
 
     RewriteEngine On
 
+    # [SEGURIDAD] Bloquea archivos y carpetas internas de Laravel que no deben
+    # servirse nunca: .env, .git, backups, zips, composer, y el codigo fuente.
+    # .well-known queda permitido (certificados SSL / acme-challenge).
+    RewriteRule ^\.well-known/ - [L]
+    RewriteRule (^|/)\. - [F,L]
+    RewriteRule ^(app|bootstrap|config|database|resources|routes|storage|tests|vendor|node_modules)(/|$) - [F,L]
+    RewriteRule \.(zip|rar|7z|tar|gz|sql|bak|log|lock|env|md|xml\.dist)$ - [F,NC,L]
+    RewriteRule \.bak[^/]*$ - [F,NC,L]
+    RewriteRule ^(artisan|composer\.json|package\.json|phpunit\.xml|vite\.config\.js)$ - [F,NC,L]
+
+    # [CWV] Redireccion a HTTPS antes que cualquier otra regla, en un solo salto
+    # y permanente (301). Antes era 302 y se evaluaba despues del front controller.
+    RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1) [NC]
+    RewriteCond %{SERVER_PORT} 80
+    RewriteRule ^(.*)$ https://zeekrinterlomas.com/$1 [R=301,L]
+
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
@@ -20,10 +36,60 @@
     RewriteRule ^ index.php [L]
 </IfModule>
 
-RewriteEngine On
-    RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1) [NC]
-RewriteCond %{SERVER_PORT} 80
-RewriteRule ^(.*)$ https://zeekrinterlomas.com/$1 [R,L]
+# =====================================================================
+# [CWV] Compresion de texto (HTML, CSS, JS, SVG, JSON, fuentes TTF)
+# =====================================================================
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml text/javascript
+    AddOutputFilterByType DEFLATE application/javascript application/x-javascript application/json
+    AddOutputFilterByType DEFLATE application/xml application/rss+xml image/svg+xml
+    AddOutputFilterByType DEFLATE font/ttf font/otf application/x-font-ttf application/vnd.ms-fontobject
+</IfModule>
+
+# =====================================================================
+# [CWV] Cache del navegador para archivos estaticos
+# Imagenes, videos y fuentes: 1 ano. CSS/JS: 30 dias (no llevan version
+# en la URL todavia; al cambiarlos hay que versionarlos o esperar).
+# =====================================================================
+<IfModule mod_mime.c>
+    AddType image/avif .avif
+    AddType image/webp .webp
+    AddType font/woff2 .woff2
+    AddType video/webm .webm
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 hour"
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType image/avif "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType video/mp4 "access plus 1 year"
+    ExpiresByType video/webm "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType application/x-font-ttf "access plus 1 year"
+    ExpiresByType text/css "access plus 30 days"
+    ExpiresByType text/javascript "access plus 30 days"
+    ExpiresByType application/javascript "access plus 30 days"
+    ExpiresByType application/pdf "access plus 30 days"
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(avif|webp|jpe?g|png|gif|svg|ico|mp4|webm|woff2?|ttf)$">
+        Header set Cache-Control "public, max-age=31536000"
+    </FilesMatch>
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    Header unset ETag
+</IfModule>
+FileETag None
 
 # php -- BEGIN cPanel-generated handler, do not edit
 # Configure el paquete “ea-php82” como el lenguaje de programación predeterminado “PHP”.
