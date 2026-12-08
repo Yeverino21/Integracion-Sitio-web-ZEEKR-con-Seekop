@@ -121,7 +121,7 @@
 
   <link rel="icon" href="{{ URL::asset('favicon.png') }}">
   @include('partials.styles')
-  <link href="{{ URL::asset('assets/css/master.css') }}" rel="stylesheet" /> {{-- [CWV] CSS principal externo y cacheable --}}
+  <link href="{{ URL::asset('assets/css/master.min.css') }}?v={{ filemtime(public_path('../assets/css/master.min.css')) }}" rel="stylesheet" /> {{-- [CWV] CSS principal externo y cacheable --}}
   {{-- [CWV] Precarga de fuentes Noto Sans Arabic eliminada: 520 KB que no se usan en texto latino --}}
 
   
