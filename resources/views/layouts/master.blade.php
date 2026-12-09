@@ -1084,6 +1084,13 @@
                 if (rio && rio.getAttribute('data-src')) {
                     rio.src = rio.getAttribute('data-src');
                 }
+                // Galerias ocultas (.modal-swiper): sus fotos son lazy para no competir con el LCP;
+                // se precargan ya cargada la pagina para que esten listas al abrir la galeria.
+                setTimeout(function () {
+                    document.querySelectorAll('.modal-swiper img[loading="lazy"]').forEach(function (img) {
+                        img.loading = 'eager';
+                    });
+                }, 1500);
             });
         })();
     </script>

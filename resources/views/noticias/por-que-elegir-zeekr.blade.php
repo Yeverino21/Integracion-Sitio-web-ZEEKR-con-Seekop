@@ -632,7 +632,7 @@
                                         <div aria-hidden="true"
                                             style="background-image: url(&quot;data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAoHBwgHBgoICAgLEwoLDiMXDRUNDh0NFhUYFxYdGCITFhUdHysjGh0oKRUWJDUlKC0vMjIyGSI4PTcwPCsxMi8BCgsLAg0OHA4QHDscFhwvLy8vLy87Ly8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vL//AABEIAA4AGAMBIgACEQEDEQH/xAAXAAADAQAAAAAAAAAAAAAAAAAABAUG/8QAHRAAAQUBAAMAAAAAAAAAAAAAAQACAwQRBRITIf/EABYBAQEBAAAAAAAAAAAAAAAAAAMCAP/EABoRAAEFAQAAAAAAAAAAAAAAADEAAQMGEQL/2gAMAwEAAhEDEQA/AL5bUpj44JvmXa8k2aohqe9+OeVS53JZG8EOSyy2t3KGOOtYFqooqzjvkEJKOEtwBxQpbu04Vn4rehf/2Q==&quot;); background-size: cover; opacity: 0; transition: opacity 500ms 500ms; position: absolute; left: -5%; top: -5%; width: 110%; height: 110%;">
                                         </div>
-                                        <picture><img
+                                        <picture><img loading="lazy"
                                                 src="{{ URL::asset('assets/images/noticias') }}/{{ $articulo->slug }}/{{ $articulo->imagen_principal }}"
                                                 style="opacity: 1; transition: opacity 500ms 500ms; position: absolute; left: 0px; top: 0px; width: 100%; height: 100%;">
                                         </picture><noscript>

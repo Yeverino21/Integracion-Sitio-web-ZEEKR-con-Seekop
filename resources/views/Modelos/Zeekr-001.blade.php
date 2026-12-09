@@ -2051,11 +2051,11 @@
     <div class="swiper-container" id="swiper-exterior">
         <button id="close-carousel-ext">&times;</button>
         <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/001/1729044620-001-lifestyle-car-2.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/001/1729044634-001-lifestyle-car-people3.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/001/1729044622-001-lifestyle-car-3.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/001/1729044618-001-lifestyle-car-people1.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/001/1729044627-001-lifestyle-car.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/001/1729044620-001-lifestyle-car-2.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/001/1729044634-001-lifestyle-car-people3.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/001/1729044622-001-lifestyle-car-3.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/001/1729044618-001-lifestyle-car-people1.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/001/1729044627-001-lifestyle-car.avif')}}" alt=""></div>
         </div>
         <!-- Paginación -->
         <div class="swiper-pagination"></div>
@@ -2069,9 +2069,9 @@
     <div class="swiper-container" id="swiper-interior">
         <button id="close-carousel-int">&times;</button>
         <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/001/1729044634-001-interior-1.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/001/1729044617-001-interior-2.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/001/1729044626-001-interior-screen.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/001/1729044634-001-interior-1.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/001/1729044617-001-interior-2.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/001/1729044626-001-interior-screen.avif')}}" alt=""></div>
         </div>
         <!-- Paginación -->
         <div class="swiper-pagination"></div>

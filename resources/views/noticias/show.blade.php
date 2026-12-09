@@ -486,8 +486,8 @@
                      @elseif($elemento->tipo === 'imagen')
                         <div class="image-block-wrapper mb-24 mt-24">
                             <div style="position: relative; width: 100%; overflow: hidden;">
-                                <img src="{{ URL::asset('assets/images/noticias') }}/{{ $articulo->slug }}/{{ $elemento->contenido }}" 
-                                    style="height: auto; display: block;">
+                                <img src="{{ URL::asset('assets/images/noticias') }}/{{ $articulo->slug }}/{{ $elemento->contenido }}"
+                                    style="height: auto; display: block;" loading="lazy">
                                 <noscript>
                                     <img src="{{ $elemento->contenido }}" 
                                         style="height: auto; display: block;" loading="lazy"/>

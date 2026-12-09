@@ -1808,10 +1808,10 @@ $(document).ready(function() {
     <div class="swiper-container" id="mySwiper">
         <button id="close-carousel">&times;</button>
         <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1745917579-intelligent-sensor-automatic-door.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1745917573-intelligent-sensor-automatic-door.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1745917578-11.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1745917572-zeekrx_exterior_main_tab.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1745917579-intelligent-sensor-automatic-door.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1745917573-intelligent-sensor-automatic-door.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1745917578-11.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1745917572-zeekrx_exterior_main_tab.avif')}}" alt=""></div>
         </div>
         <!-- Paginación -->
         <div class="swiper-pagination"></div>
@@ -1825,12 +1825,12 @@ $(document).ready(function() {
     <div class="swiper-container" id="swiper-exterior">
         <button id="close-carousel-ext">&times;</button>
         <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1749118363-second-row-seats-gray-black.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1749118363-25eu_lhd_7x_int_36.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1749118362-25eu_lhd_7x_int_30.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1749118362-25eu_lhd_7x_int_38.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1749118363-rear-seat-black.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/7X/1749118362-25eu_lhd_7x_int_25.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1749118363-second-row-seats-gray-black.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1749118363-25eu_lhd_7x_int_36.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1749118362-25eu_lhd_7x_int_30.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1749118362-25eu_lhd_7x_int_38.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1749118363-rear-seat-black.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/7X/1749118362-25eu_lhd_7x_int_25.avif')}}" alt=""></div>
         </div>
         <!-- Paginación -->
         <div class="swiper-pagination"></div>

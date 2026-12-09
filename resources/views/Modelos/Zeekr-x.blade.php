@@ -2099,11 +2099,11 @@ $(document).ready(function () {
     <div class="swiper-container" id="swiper-exterior">
         <button id="close-carousel-ext">&times;</button>
         <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1725955259-bg-2.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1726296232-bg-2.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1726296238-bg-1.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1726296235-bg-3.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1729154003-20240930ri_bx1e_studio_08_rear_right_45_v2-2.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1725955259-bg-2.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1726296232-bg-2.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1726296238-bg-1.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1726296235-bg-3.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1729154003-20240930ri_bx1e_studio_08_rear_right_45_v2-2.avif')}}" alt=""></div>
         </div>
         <!-- Paginación -->
         <div class="swiper-pagination"></div>
@@ -2117,11 +2117,11 @@ $(document).ready(function () {
     <div class="swiper-container" id="swiper-interior">
         <button id="close-carousel-int">&times;</button>
         <div class="swiper-wrapper">
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1729154005-zeekr-x-back-row.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1725955257-bg-6.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1728635190-1.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1728635191-3.avif')}}" alt=""></div>
-            <div class="swiper-slide"><img src="{{ URL::asset('assets/images/modelos/X/1728635190-4.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1729154005-zeekr-x-back-row.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1725955257-bg-6.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1728635190-1.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1728635191-3.avif')}}" alt=""></div>
+            <div class="swiper-slide"><img loading="lazy" src="{{ URL::asset('assets/images/modelos/X/1728635190-4.avif')}}" alt=""></div>
         </div>
         <!-- Paginación -->
         <div class="swiper-pagination"></div>
