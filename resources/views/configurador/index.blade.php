@@ -2,8 +2,26 @@
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}" dir="ltr">
 
 <head>
+    <!-- [CWV] Terceros diferidos: gtag.js (GA4), GTM y Meta Pixel se descargan en la primera
+         interaccion o 5 s despues de load. Las llamadas de abajo quedan en cola. -->
+    <script>
+        (function (w, d) {
+            var done = false;
+            function add(src) { var s = d.createElement('script'); s.async = true; s.src = src; d.head.appendChild(s); }
+            function load() {
+                if (done) { return; }
+                done = true;
+                add('https://www.googletagmanager.com/gtag/js?id=G-4RSVFW3VW3');
+                add('https://www.googletagmanager.com/gtm.js?id=GTM-MLVWDNML');
+                add('https://connect.facebook.net/en_US/fbevents.js');
+            }
+            ['scroll', 'pointerdown', 'touchstart', 'keydown', 'mousemove'].forEach(function (ev) {
+                w.addEventListener(ev, load, { once: true, passive: true });
+            });
+            w.addEventListener('load', function () { setTimeout(load, 5000); });
+        })(window, document);
+    </script>
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RSVFW3VW3"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
@@ -12,31 +30,21 @@
         gtag('config', 'G-4RSVFW3VW3');
     </script>
     <meta charset="utf-8">
-    <!-- Google Tag Manager -->
+    <!-- Google Tag Manager (gtm.js lo descarga el cargador diferido) -->
     <script>
-        (function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-MLVWDNML');
+        window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     </script>
     <!-- End Google Tag Manager -->
-    <!-- Meta Pixel Code -->
+    <!-- Meta Pixel Code (fbevents.js lo descarga el cargador diferido) -->
     <script>
-        !function (f, b, e, v, n, t, s) {
-            if (f.fbq) return; n = f.fbq = function () {
+        !function (f) {
+            if (f.fbq) return; var n = f.fbq = function () {
                 n.callMethod ?
                 n.callMethod.apply(n, arguments) : n.queue.push(arguments)
             };
             if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-            n.queue = []; t = b.createElement(e); t.async = !0;
-            t.src = v; s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
-        }(window, document, 'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
+            n.queue = [];
+        }(window);
         fbq('init', '976393137859693');
         fbq('track', 'PageView');
     </script>

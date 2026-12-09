@@ -23,14 +23,34 @@
          DNS de los scripts diferidos (se cargan al final de la pagina). --}}
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="preconnect" href="https://code.jquery.com">
-    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     <link rel="preconnect" href="https://www.datocms-assets.com">{{-- [CWV] imagen LCP de los modelos y fotos del menu --}}
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://cdn.respond.io">
     <link rel="dns-prefetch" href="https://unpkg.com">
     <link rel="dns-prefetch" href="https://www.google.com">
-    <!-- Google tag (gtag.js) --> 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RSVFW3VW3"></script> 
+    <!-- [CWV] Terceros diferidos: gtag.js (GA4), GTM y Meta Pixel se descargan en la primera
+         interaccion (scroll, toque, tecla, mouse) o 5 s despues de 'load', lo que pase antes.
+         Las llamadas gtag()/dataLayer/fbq() de abajo quedan en cola y se envian al cargar. -->
+    <script>
+      (function (w, d) {
+        var done = false;
+        function add(src) { var s = d.createElement('script'); s.async = true; s.src = src; d.head.appendChild(s); }
+        function load() {
+          if (done) { return; }
+          done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-4RSVFW3VW3');
+          add('https://www.googletagmanager.com/gtm.js?id=GTM-MLVWDNML');
+          add('https://connect.facebook.net/en_US/fbevents.js');
+        }
+        w.__loadThirdParty = load;
+        ['scroll', 'pointerdown', 'touchstart', 'keydown', 'mousemove'].forEach(function (e) {
+          w.addEventListener(e, load, { once: true, passive: true });
+        });
+        w.addEventListener('load', function () { setTimeout(load, 5000); });
+      })(window, document);
+    </script>
+    <!-- Google tag (gtag.js) -->
     <script>
       window.dataLayer = window.dataLayer || []; 
       function gtag(){dataLayer.push(arguments);} 
@@ -45,28 +65,20 @@
   
   <!-- Google Tag Manager -->
   <script>
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-      })(window,document,'script','dataLayer','GTM-MLVWDNML');
+    // [CWV] Solo el evento de arranque; gtm.js lo descarga __loadThirdParty
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
   </script>
 <!-- End Google Tag Manager -->
  <!-- Meta Pixel Code -->
 <script>
-    // [CWV] Se difiere hasta que la pagina termine de cargar para no competir con el LCP
-    window.addEventListener('load', function () {
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    // [CWV] Cola de fbq (snippet oficial sin la descarga); fbevents.js lo descarga __loadThirdParty
+    !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};
     if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
+    n.queue=[];}(window);
     fbq('init', '976393137859693');
     fbq('track', 'PageView');
-    });
     </script>
     <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=976393137859693&ev=PageView&noscript=1"
 /></noscript>
