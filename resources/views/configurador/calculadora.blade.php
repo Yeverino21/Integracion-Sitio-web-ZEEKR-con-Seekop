@@ -104,7 +104,7 @@
                                     data-preciokwh="{{ $value->PrecioKWH }}"
                                     data-preciogas="{{ $value->PrecioGas }}"
                                     data-rendimiento="{{ $value->Rendimiento }}"
-                                    data-Imagen="{{ asset( $value->Imagen) }}" >
+                                    data-Imagen="{{ asset(is_file(base_path($__w = preg_replace('/\.(png|jpe?g)$/i', '.webp', (string) $value->Imagen))) ? $__w : $value->Imagen) }}" >{{-- [CWV] usa la version .webp si existe --}}
                                     {{ $value->Descripcion }}
                                 </option>                         
                             @endforeach

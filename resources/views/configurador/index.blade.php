@@ -559,8 +559,8 @@
                                             _g-value="Premium connected gratis por 3 años">
                                             <div data-v-cfdf3679="" class="van-image van-image--round img"
                                                 style="overflow: hidden; border-radius: 2px;"><img alt="" class="van-image__img"
-                                                    data-src="assets/images/configurador/accesorios/saber_mas.png"
-                                                    src="assets/images/configurador/accesorios/saber_mas.png"
+                                                    data-src="assets/images/configurador/accesorios/saber_mas.webp"
+                                                    src="assets/images/configurador/accesorios/saber_mas.webp"
                                                     lazy="loaded" style="object-fit: cover;"></div>
                                             <div data-v-cfdf3679="" class="three_left flex_con">
                                                 <div data-v-cfdf3679="" class="three_left_title change_en">Premium connected gratis por 3 años
@@ -587,7 +587,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 1" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas1.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 1" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas1.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Entretenimiento y transmisión incluidos</div>
@@ -599,7 +599,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas2.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas2.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Servicios conectados premium</div>
@@ -623,7 +623,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas4.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas4.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Asistente inteligente</div>
@@ -635,7 +635,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas4.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas4.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Movilidad inteligente para vehículos eléctricos</div>
@@ -648,7 +648,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas5.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas5.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Conectividad estándar</div>

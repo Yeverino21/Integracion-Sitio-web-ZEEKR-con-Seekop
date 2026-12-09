@@ -150,7 +150,7 @@
             
             
             <!--<div class="carousel-item-a intro-item bg-image"-->
-            <!--    style="background-image: url('assets/images/home/barnner/2.jpeg')">-->
+            <!--    style="background-image: url('assets/images/home/barnner/2.webp')">-->
             <!--    <div class="overlay"></div>-->
             <!--    <div class="cover-content">-->
             <!--        <div class="cover-content-wrapper">-->
@@ -209,7 +209,7 @@
             </div>
 
             <!--{{-- <div class="carousel-item-a intro-item bg-image"-->
-            <!--    style="background-image: url('assets/images/home/barnner/Collage.png')">-->
+            <!--    style="background-image: url('assets/images/home/barnner/Collage.webp')">-->
             <!--    <div class="overlay"></div>-->
             <!--    <div class="cover-content">-->
             <!--        <div class="cover-content-wrapper">-->
@@ -394,7 +394,7 @@
                     media="(min-width: 576px)">
                 {{-- [CWV] mock-up.jpg venia de datocms-assets.com sin optimizar: 1217 KB.
                      Ya existe copia local identica (780x1688) en 182 KB. Ahorro: 1035 KB. --}}
-                <img data-v-93c0a6d8="" src="{{ URL::asset('assets/images/modelos/7X/1745917602-mock-up.jpg') }}"
+                <img data-v-93c0a6d8="" src="{{ URL::asset('assets/images/modelos/7X/1745917602-mock-up.webp') }}"
                     alt="Zeekr Interlomas" loading="lazy">
             </picture>
         </figure>
