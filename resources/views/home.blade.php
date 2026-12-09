@@ -657,8 +657,8 @@
 
 
 @section('js')
-    <script src="{{ URL::asset('assets/js/menu/jquery.min.js') }}"></script>
+    {{-- [CWV] jQuery 3.3.1 duplicado eliminado: el layout ya carga jQuery 3.6 --}}
     <script src="{{ URL::asset('assets/js/barner/popper.min.js') }}"></script>
     <script src="{{ URL::asset('assets/js/barner/owl.carousel.min.js') }}"></script>
-    <script src="{{ URL::asset('assets/js/barner/scrollreveal.min.js') }}"></script>
+    {{-- [CWV] ScrollReveal 3.3.6 duplicado eliminado: el layout carga la 4.x y es la que usa main.js --}}
 @endsection

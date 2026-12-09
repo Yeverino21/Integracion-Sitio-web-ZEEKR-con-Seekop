@@ -3,6 +3,21 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {{-- [CWV] Cola de "document ready" mientras jQuery carga al final del body.
+         Permite que los scripts del contenido usen $(document).ready(fn), $(fn) o
+         jQuery(function($){...}) sin cargar jQuery de forma bloqueante en el <head>.
+         Cuando el jQuery real carga, se ejecuta la cola (ver mas abajo). --}}
+    <script>
+      (function (w, d) {
+        if (w.jQuery) { return; }
+        var q = w.__jqReadyQueue = [];
+        var shim = function (a) {
+          if (typeof a === 'function') { q.push(a); return; }
+          return { ready: function (f) { q.push(f); } };
+        };
+        w.$ = w.jQuery = shim;
+      })(window, document);
+    </script>
     {{-- [CWV] Preconnect: abre la conexion (DNS+TCP+TLS) a los dominios de recursos
          criticos mientras el navegador parsea el HTML. dns-prefetch solo resuelve el
          DNS de los scripts diferidos (se cargan al final de la pagina). --}}
@@ -209,7 +224,7 @@
 </head>
 
 
-<body style="">
+<body style="" data-bs-no-jquery>{{-- [CWV] Bootstrap 5 va con defer: que no sobrescriba los plugins jQuery de Bootstrap 4 --}}
   <!-- Google Tag Manager (noscript) -->
   <noscript>
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MLVWDNML"  height="0" width="0" style="display:none;visibility:hidden"></iframe>
@@ -544,14 +559,50 @@
       @include('partials.scripts')
       <!-- jQuery (Debe ir primero) -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
+    <script>
+      {{-- [CWV] Ejecuta los "ready" que se encolaron antes de que cargara jQuery --}}
+      (window.__jqReadyQueue || []).forEach(function (f) { jQuery(f); });
+      window.__jqReadyQueue = [];
+    </script>
+
       @yield('js')
      <script src="{{ URL::asset('assets/js/menu/bootstrap.min.js') }}"></script>
      <!-- ScrollReveal desde CDN -->
     <script src="https://unpkg.com/scrollreveal" defer></script>
       <script src="{{ URL::asset('assets/js/main.js') }}" defer></script>
       <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
-      <script src="https://www.google.com/recaptcha/api.js?render={{ config('services.recaptcha.site_key') }}" defer></script>
+      {{-- [CWV] reCAPTCHA (~400 KB de JS) bajo demanda: se descarga con la primera
+           interaccion del usuario (scroll, toque, tecla, foco) en vez de en cada carga.
+           Mientras tanto grecaptcha.ready(fn) queda en cola (patron documentado por Google
+           via ___grecaptcha_cfg.fns) y se ejecuta al cargar, asi ningun envio falla.
+           Si la vista ya incluye su propio api.js (contacto, prueba de manejo) no se hace nada. --}}
+      <script>
+        (function (w, d) {
+          if (d.querySelector('script[src*="recaptcha/api.js"]')) { return; }
+          var SRC = 'https://www.google.com/recaptcha/api.js?render={{ config('services.recaptcha.site_key') }}';
+          var loaded = false;
+          var EVENTS = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'focusin', 'mousemove'];
+          function load() {
+            if (loaded) { return; }
+            loaded = true;
+            EVENTS.forEach(function (e) { w.removeEventListener(e, load, true); });
+            var s = d.createElement('script');
+            s.src = SRC; s.async = true;
+            d.head.appendChild(s);
+          }
+          if (typeof w.grecaptcha === 'undefined') {
+            w.grecaptcha = {
+              ready: function (cb) {
+                var c = '___grecaptcha_cfg';
+                w[c] = w[c] || {};
+                (w[c].fns = w[c].fns || []).push(cb);
+                load();
+              }
+            };
+          }
+          EVENTS.forEach(function (e) { w.addEventListener(e, load, { capture: true, passive: true }); });
+        })(window, document);
+      </script>
       <script>
 
         // Método extra para regex

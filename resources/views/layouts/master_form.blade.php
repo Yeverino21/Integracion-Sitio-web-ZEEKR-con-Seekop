@@ -2724,7 +2724,7 @@
 </head>
 
 
-<body style="">
+<body style="" data-bs-no-jquery>{{-- [CWV] Bootstrap 5 va con defer: que no sobrescriba los plugins jQuery de Bootstrap 4 --}}
   <!-- Google Tag Manager (noscript) -->
   <noscript>
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MLVWDNML"  height="0" width="0" style="display:none;visibility:hidden"></iframe>

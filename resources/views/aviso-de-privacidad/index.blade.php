@@ -208,7 +208,7 @@
 
 
 @section('js')
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    {{-- [CWV] jQuery duplicado eliminado: ya lo carga el layout --}}
     <script>
         $(document).ready(function() {
             addColor('logo-svg');

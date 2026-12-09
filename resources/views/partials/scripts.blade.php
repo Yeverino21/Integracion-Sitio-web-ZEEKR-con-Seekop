@@ -1,1 +1,1 @@
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>{{-- [CWV] defer: solo se usa al enviar formularios --}}

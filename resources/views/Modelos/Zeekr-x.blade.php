@@ -786,8 +786,8 @@
   <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/CarouselV1.DnwRAcq4.css') }}">
   <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ServiceV1.BY7t5_af.css') }}">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  {{-- [CWV] jQuery ya lo carga el layout al final del body (antes bloqueaba el render desde el head); los $(document).ready del contenido quedan en cola --}}
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>{{-- [CWV] defer: se usa dentro de document.ready --}}
 @endsection
 
 
