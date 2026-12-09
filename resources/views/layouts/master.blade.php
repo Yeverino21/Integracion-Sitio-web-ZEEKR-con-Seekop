@@ -24,6 +24,7 @@
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="preconnect" href="https://code.jquery.com">
     <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="preconnect" href="https://www.datocms-assets.com">{{-- [CWV] imagen LCP de los modelos y fotos del menu --}}
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://cdn.respond.io">
     <link rel="dns-prefetch" href="https://unpkg.com">
@@ -1052,8 +1053,16 @@
             function start() {
                 if (started) { return; }
                 started = true;
+                // Videos fuera de carrusel: se descargan al acercarse a la pantalla (~800 px),
+                // no al cargar la pagina (Zeekr X tenia ~10 MB de video muy abajo).
+                var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
+                    entries.forEach(function (e) {
+                        if (e.isIntersecting) { io.unobserve(e.target); loadVideo(e.target); }
+                    });
+                }, { rootMargin: '800px 0px' }) : null;
                 document.querySelectorAll('video').forEach(function (v) {
-                    if (!v.closest('.owl-carousel')) { loadVideo(v); }
+                    if (v.closest('.owl-carousel')) { return; }
+                    if (io && v.querySelector('source[data-src]')) { io.observe(v); } else { loadVideo(v); }
                 });
                 document.querySelectorAll('.owl-carousel').forEach(loadActive);
             }

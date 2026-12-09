@@ -455,9 +455,8 @@
                                         data-swiper-slide-index="0" style="width: 1872px;">
                                         <div data-v-de20ddca="" class="slide-image__shaper">
                                             <picture data-v-0760dcc5="" data-v-de20ddca="" class="picture slide-image">
-                                                <img data-v-0760dcc5=""
+                                                <img fetchpriority="high" data-v-0760dcc5=""
                                                     src="{{ URL::asset('assets/images/servicio/1728550073-7r503011.avif') }}"
-                                                    loading="lazy"
                                                     alt="Excelencia en Cada Kilómetro: Tu Auto, Nuestro Compromiso">
                                             </picture>
                                         </div>
@@ -532,9 +531,9 @@
                                 <li data-v-77cb571d="" class="alternate-list-item">
                                     <div data-v-77cb571d="" class="alternate-list-item__picture">
                                         <picture data-v-893d3ba0="" data-v-77cb571d="" class="picture">
-                                            <source data-v-893d3ba0="" srcset="https://www.datocms-assets.com/143653/1763157072-zee_05nov_1banner_25.png?auto=format" media="(min-width: 992px)">
-                                            <source data-v-893d3ba0="" srcset="https://www.datocms-assets.com/143653/1763157054-zee_05nov_carta_banner_25.png?auto=format" media="(min-width: 576px)">
-                                            <img data-v-893d3ba0="" src="https://www.datocms-assets.com/143653/1763162577-zee_05nov_1banner_25-1-1.png?auto=format" loading="lazy" alt="">
+                                            <source data-v-893d3ba0="" srcset="https://www.datocms-assets.com/143653/1763157072-zee_05nov_1banner_25.png?auto=format&w=1920&fit=max" media="(min-width: 992px)">
+                                            <source data-v-893d3ba0="" srcset="https://www.datocms-assets.com/143653/1763157054-zee_05nov_carta_banner_25.png?auto=format&w=1920&fit=max" media="(min-width: 576px)">
+                                            <img data-v-893d3ba0="" src="https://www.datocms-assets.com/143653/1763162577-zee_05nov_1banner_25-1-1.png?auto=format&w=1920&fit=max" loading="lazy" alt="">
                                         </picture>
                                     </div>
                                     <div data-v-77cb571d="" class="alternate-list-item__content">
@@ -619,9 +618,9 @@
                                 <li data-v-77cb571d="" class="alternate-list-item">
                                     <div data-v-77cb571d="" class="alternate-list-item__picture">
                                         <picture data-v-893d3ba0="" data-v-77cb571d="" class="picture">
-                                            <source data-v-893d3ba0="" srcset="https://www.datocms-assets.com/143653/1764297573-715246992.jpg?auto=format" media="(min-width: 992px)">
-                                            <source data-v-893d3ba0="" srcset="https://www.datocms-assets.com/143653/1764296292-zee_21nov_ban_4585-x-2550_25_2.png?auto=format" media="(min-width: 576px)">
-                                            <img data-v-893d3ba0="" src="https://www.datocms-assets.com/143653/1764296292-zee_21nov_ban_4585-x-2550_25_2.png?auto=format" loading="lazy" alt="">
+                                            <source data-v-893d3ba0="" srcset="https://www.datocms-assets.com/143653/1764297573-715246992.jpg?auto=format&w=1920&fit=max" media="(min-width: 992px)">
+                                            <source data-v-893d3ba0="" srcset="https://www.datocms-assets.com/143653/1764296292-zee_21nov_ban_4585-x-2550_25_2.png?auto=format&w=1920&fit=max" media="(min-width: 576px)">
+                                            <img data-v-893d3ba0="" src="https://www.datocms-assets.com/143653/1764296292-zee_21nov_ban_4585-x-2550_25_2.png?auto=format&w=1920&fit=max" loading="lazy" alt="">
                                         </picture>
                                     </div>
                                     <div data-v-77cb571d="" class="alternate-list-item__content">

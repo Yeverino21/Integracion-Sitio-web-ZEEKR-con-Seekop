@@ -709,13 +709,12 @@
                 <section data-v-f2ecd22a="" class="intro">
                     <picture data-v-893d3ba0="" data-v-f2ecd22a="" class="picture intro-background">
                         <source data-v-893d3ba0=""
-                            srcset="https://www.datocms-assets.com/143653/1753894304-3840x2160-px_my2026_001.jpg?auto=format"
+                            srcset="https://www.datocms-assets.com/143653/1753894304-3840x2160-px_my2026_001.jpg?auto=format&w=1920&fit=max"
                             media="(min-width: 992px)">
                         <source data-v-893d3ba0=""
-                            srcset="https://www.datocms-assets.com/143653/1753894304-1668x2388-px_my2026_001.jpg?auto=format"
-                            media="(min-width: 576px)"><img data-v-893d3ba0=""
-                            src="https://www.datocms-assets.com/143653/1753894304-780x1688-px_my2026_001.jpg?auto=format"
-                            loading="lazy" alt="">
+                            srcset="https://www.datocms-assets.com/143653/1753894304-1668x2388-px_my2026_001.jpg?auto=format&w=1920&fit=max"
+                            media="(min-width: 576px)"><img fetchpriority="high" data-v-893d3ba0=""
+                            src="https://www.datocms-assets.com/143653/1753894304-780x1688-px_my2026_001.jpg?auto=format&w=1920&fit=max" alt="">
                     </picture>
                     <div data-v-f2ecd22a="" class="intro-wrapper">
                         <div data-v-f2ecd22a="" class="intro-content">
@@ -845,67 +844,67 @@
                                 <picture id="img-black" data-v-893d3ba0="" data-v-64a21925="" class="picture responsive-image "
                                     style="">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1729662013-black-pc.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1729662013-black-pc.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 992px)">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1729662013-black-pad.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1729662013-black-pad.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1729662024-black-mobile.jpg?auto=format"
+                                        src="https://www.datocms-assets.com/143653/1729662024-black-mobile.jpg?auto=format&w=1920&fit=max"
                                         loading="lazy" alt="">
                                 </picture>
                                 <picture id="img-grey" data-v-893d3ba0="" data-v-64a21925="" class="picture responsive-image"
                                     style="display: none;">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1729662020-grey-pc.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1729662020-grey-pc.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 992px)">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1729662015-grey-pad.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1729662015-grey-pad.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1729662018-grey-mobile.jpg?auto=format"
+                                        src="https://www.datocms-assets.com/143653/1729662018-grey-mobile.jpg?auto=format&w=1920&fit=max"
                                         loading="lazy" alt="">
                                 </picture>
                                 <picture  id="img-white" data-v-893d3ba0="" data-v-64a21925="" class="picture responsive-image"
                                     style="display: none;">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1729662022-white-pc.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1729662022-white-pc.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 992px)">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1729662020-white-pad.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1729662020-white-pad.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1729662018-white-mobile.jpg?auto=format"
+                                        src="https://www.datocms-assets.com/143653/1729662018-white-mobile.jpg?auto=format&w=1920&fit=max"
                                         loading="lazy" alt="">
                                 </picture>
                                 <picture id="img-orange"  data-v-893d3ba0="" data-v-64a21925="" class="picture responsive-image"
                                     style="display: none;">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1728888538-car-space-1.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1728888538-car-space-1.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 992px)">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1728888549-car-sapce.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1728888549-car-sapce.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1728888571-car-space-6.jpg?auto=format"
+                                        src="https://www.datocms-assets.com/143653/1728888571-car-space-6.jpg?auto=format&w=1920&fit=max"
                                         loading="lazy" alt="">
                                 </picture>
                                 <picture id="img-green" data-v-893d3ba0="" data-v-64a21925="" class="picture responsive-image"
                                     style="display: none;">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1755229045-pc.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1755229045-pc.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 992px)">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1755229044-pad.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1755229044-pad.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1755229041-mobile.jpg?auto=format"
+                                        src="https://www.datocms-assets.com/143653/1755229041-mobile.jpg?auto=format&w=1920&fit=max"
                                         loading="lazy" alt="">
                                 </picture>
                                 <picture id="img-blue" data-v-893d3ba0="" data-v-64a21925="" class="picture responsive-image"
                                     style="display: none;">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1755228898-pc-1.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1755228898-pc-1.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 992px)">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1755228898-pad-1.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1755228898-pad-1.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1755228897-mobile-1.jpg?auto=format"
+                                        src="https://www.datocms-assets.com/143653/1755228897-mobile-1.jpg?auto=format&w=1920&fit=max"
                                         loading="lazy" alt="">
                                 </picture>
                             </div>
@@ -983,32 +982,32 @@
                             <div data-v-64a21925="" class="image">
                                 <picture id="img-charcoal-black" data-v-893d3ba0="" data-v-64a21925="" class="picture responsive-image" style="">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1751618462-black-pc.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1751618462-black-pc.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 992px)">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1751618462-black-pad.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1751618462-black-pad.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1751618462-black-mobile.jpg?auto=format" loading="lazy"
+                                        src="https://www.datocms-assets.com/143653/1751618462-black-mobile.jpg?auto=format&w=1920&fit=max" loading="lazy"
                                         alt="">
                                 </picture>
                                 <picture id="img-midnight-blue" data-v-893d3ba0="" data-v-64a21925="" class="picture responsive-image" style="display: none;">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1751616464-white-pc.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1751616464-white-pc.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 992px)">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1751616464-white-pad.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1751616464-white-pad.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1751616464-white-mobile.jpg?auto=format" loading="lazy"
+                                        src="https://www.datocms-assets.com/143653/1751616464-white-mobile.jpg?auto=format&w=1920&fit=max" loading="lazy"
                                         alt="">
                                 </picture>
                                 <picture id="img-gray-orange" data-v-893d3ba0="" data-v-64a21925="" class="picture responsive-image" style="display: none;">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1753946151-zeekr_gray-orange-interior_pc.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1753946151-zeekr_gray-orange-interior_pc.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 992px)">
                                     <source data-v-893d3ba0=""
-                                        srcset="https://www.datocms-assets.com/143653/1753946138-zeekr_gray-orange-interior_pad.jpg?auto=format"
+                                        srcset="https://www.datocms-assets.com/143653/1753946138-zeekr_gray-orange-interior_pad.jpg?auto=format&w=1920&fit=max"
                                         media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1753946116-zeekr_gray-orange-interior_mobile.jpg?auto=format"
+                                        src="https://www.datocms-assets.com/143653/1753946116-zeekr_gray-orange-interior_mobile.jpg?auto=format&w=1920&fit=max"
                                         loading="lazy" alt="">
                                 </picture>
                             </div>
@@ -1094,12 +1093,12 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <source data-v-893d3ba0=""
-                                                srcset="https://www.datocms-assets.com/143653/1754056733-zeekr-x-eu-share-32.jpg?auto=format"
+                                                srcset="https://www.datocms-assets.com/143653/1754056733-zeekr-x-eu-share-32.jpg?auto=format&w=1920&fit=max"
                                                 media="(min-width: 992px)">
                                             <source data-v-893d3ba0=""
-                                                srcset="https://www.datocms-assets.com/143653/1754056733-zeekr-x-eu-share-32.jpg?auto=format"
+                                                srcset="https://www.datocms-assets.com/143653/1754056733-zeekr-x-eu-share-32.jpg?auto=format&w=1920&fit=max"
                                                 media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1754056733-zeekr-x-eu-share-32.jpg?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1754056733-zeekr-x-eu-share-32.jpg?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt="">
                                         </picture>
                                     </div>
@@ -1112,7 +1111,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1705565347-exterior-feature-01-2x.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1705565347-exterior-feature-01-2x.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Luces Matrix LED Inteligentes Faros de
@@ -1126,7 +1125,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1728551176-01-1.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1728551176-01-1.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Luces traseras integradas</h3>
@@ -1138,7 +1137,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1705566160-exterior-slide-01-pad-2x.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1705566160-exterior-slide-01-pad-2x.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Coeficiente de arrastre ultra bajo de
@@ -1151,7 +1150,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1728551176-02-pc-1.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1728551176-02-pc-1.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Optimización del rendimiento del
@@ -1181,12 +1180,12 @@
                     <div data-v-24914f6e="" class="cover-background-layout" type="image">
                         <picture data-v-893d3ba0="" data-v-24914f6e="" class="picture cover-background-layout--content">
                             <source data-v-893d3ba0=""
-                                srcset="https://www.datocms-assets.com/143653/1728889603-group-1739331981.jpg?auto=format"
+                                srcset="https://www.datocms-assets.com/143653/1728889603-group-1739331981.jpg?auto=format&w=1920&fit=max"
                                 media="(min-width: 992px)">
                             <source data-v-893d3ba0=""
-                                srcset="https://www.datocms-assets.com/143653/1728889619-group-1739331982.jpg?auto=format"
+                                srcset="https://www.datocms-assets.com/143653/1728889619-group-1739331982.jpg?auto=format&w=1920&fit=max"
                                 media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                src="https://www.datocms-assets.com/143653/1728889663-group-1739331983.jpg?auto=format"
+                                src="https://www.datocms-assets.com/143653/1728889663-group-1739331983.jpg?auto=format&w=1920&fit=max"
                                 loading="lazy" alt="">
                         </picture>
                     </div>
@@ -1214,7 +1213,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1705565417-interior-slide-01-2x.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1705565417-interior-slide-01-2x.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">lluminación ambiental multicolor</h3>
@@ -1228,7 +1227,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1728560373-rectangle-46228973.jpg?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1728560373-rectangle-46228973.jpg?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Amplio maletero de 2144L</h3>
@@ -1240,7 +1239,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1705565744-interior-slide-03-pad-2x.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1705565744-interior-slide-03-pad-2x.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Climatizador inteligente de tres zonas
@@ -1253,7 +1252,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1705565731-interior-slide-02-pad-2x.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1705565731-interior-slide-02-pad-2x.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Sistema de filtración de aire HVAC N95
@@ -1266,7 +1265,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1728551186-02-pc.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1728551186-02-pc.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Audio Premium Yamaha Surround</h3>
@@ -1315,7 +1314,7 @@
                             <div data-v-40b664e2="" class="performance-slide-image">
                                 <picture data-v-893d3ba0="" data-v-40b664e2="" class="picture responsive-image">
                                     <img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1728560372-group-1739331966.jpg?auto=format"
+                                        src="https://www.datocms-assets.com/143653/1728560372-group-1739331966.jpg?auto=format&w=1920&fit=max"
                                         loading="lazy" alt=""></picture>
                             </div>
                             <h3 data-v-40b664e2="" class="performance-slide-title h5">Batería</h3>
@@ -1326,7 +1325,7 @@
                             <div data-v-40b664e2="" class="performance-slide-image">
                                 <picture data-v-893d3ba0="" data-v-40b664e2="" class="picture responsive-image">
                                     <img data-v-893d3ba0=""
-                                        src="https://www.datocms-assets.com/143653/1728560377-group-1739331965.jpg?auto=format"
+                                        src="https://www.datocms-assets.com/143653/1728560377-group-1739331965.jpg?auto=format&w=1920&fit=max"
                                         loading="lazy" alt=""></picture>
                             </div>
                             <h3 data-v-40b664e2="" class="performance-slide-title h5">Motor </h3>
@@ -1350,7 +1349,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1705565540-smart-cockpit-slide-01-2x.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1705565540-smart-cockpit-slide-01-2x.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Innovadora cabina de alta tecnología
@@ -1365,7 +1364,7 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1705565553-smart-cockpit-slide-02-2x.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1705565553-smart-cockpit-slide-02-2x.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt=""></picture>
                                     </div>
                                     <h3 data-v-78851d37="" class="slide-title h5">Chips Qualcomm Snapdragon 8155</h3>
@@ -1377,12 +1376,12 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <source data-v-893d3ba0=""
-                                                srcset="https://www.datocms-assets.com/143653/1728891658-frame-1739331986.jpg?auto=format"
+                                                srcset="https://www.datocms-assets.com/143653/1728891658-frame-1739331986.jpg?auto=format&w=1920&fit=max"
                                                 media="(min-width: 992px)">
                                             <source data-v-893d3ba0=""
-                                                srcset="https://www.datocms-assets.com/143653/1728891647-frame-1739331988.jpg?auto=format"
+                                                srcset="https://www.datocms-assets.com/143653/1728891647-frame-1739331988.jpg?auto=format&w=1920&fit=max"
                                                 media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1728982595-adas_strategy.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1728982595-adas_strategy.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt="">
                                         </picture>
                                     </div>
@@ -1397,12 +1396,12 @@
                                     <div data-v-78851d37="" class="slide-image">
                                         <picture data-v-893d3ba0="" data-v-78851d37="" class="picture responsive-image">
                                             <source data-v-893d3ba0=""
-                                                srcset="https://www.datocms-assets.com/143653/1728891801-frame-1766.jpg?auto=format"
+                                                srcset="https://www.datocms-assets.com/143653/1728891801-frame-1766.jpg?auto=format&w=1920&fit=max"
                                                 media="(min-width: 992px)">
                                             <source data-v-893d3ba0=""
-                                                srcset="https://www.datocms-assets.com/143653/1728891790-frame-1739331984.jpg?auto=format"
+                                                srcset="https://www.datocms-assets.com/143653/1728891790-frame-1739331984.jpg?auto=format&w=1920&fit=max"
                                                 media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1728891771-frame-1739331985.jpg?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1728891771-frame-1739331985.jpg?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt="">
                                         </picture>
                                     </div>
@@ -1550,12 +1549,12 @@
                                     <div data-v-f09ada74="" class="image-wrapper">
                                         <picture data-v-893d3ba0="" data-v-f09ada74="" class="picture">
                                             <source data-v-893d3ba0=""
-                                                srcset="https://www.datocms-assets.com/143653/1729662642-pc.png?auto=format"
+                                                srcset="https://www.datocms-assets.com/143653/1729662642-pc.png?auto=format&w=1920&fit=max"
                                                 media="(min-width: 992px)">
                                             <source data-v-893d3ba0=""
-                                                srcset="https://www.datocms-assets.com/143653/1728991183-pad.png?auto=format"
+                                                srcset="https://www.datocms-assets.com/143653/1728991183-pad.png?auto=format&w=1920&fit=max"
                                                 media="(min-width: 576px)"><img data-v-893d3ba0=""
-                                                src="https://www.datocms-assets.com/143653/1728991197-mobile.png?auto=format"
+                                                src="https://www.datocms-assets.com/143653/1728991197-mobile.png?auto=format&w=1920&fit=max"
                                                 loading="lazy" alt="">
                                         </picture>
                                     </div>

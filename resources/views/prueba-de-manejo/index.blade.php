@@ -98,8 +98,7 @@
                                                 <picture data-v-1724b1a7="" data-v-0c35eebf=""
                                                     class="picture responsive-image"><img
                                                         data-v-1724b1a7=""
-                                                        src="{{ URL::asset('assets/images/modelos/001/1729761031-001.avif')}}"
-                                                        loading="lazy" alt="Zeekr"></picture>
+                                                        src="{{ URL::asset('assets/images/modelos/001/1729761031-001.avif')}}" alt="Zeekr"></picture>
                                             </div>
                                             <div data-v-0c35eebf="" class="ms-item-title body5">ZEEKR 001</div>
                                         </li>
@@ -108,8 +107,7 @@
                                                 <picture data-v-1724b1a7="" data-v-0c35eebf=""
                                                     class="picture responsive-image"><img
                                                         data-v-1724b1a7=""
-                                                        src="{{ URL::asset('assets/images/modelos/X/1729761042-x.avif')}}"
-                                                        loading="lazy" alt="Zeekr"></picture>
+                                                        src="{{ URL::asset('assets/images/modelos/X/1729761042-x.avif')}}" alt="Zeekr"></picture>
                                             </div>
                                             <div data-v-0c35eebf="" class="ms-item-title body5">ZEEKR X</div>
                                         </li>
@@ -118,8 +116,7 @@
                                                 <picture data-v-1724b1a7="" data-v-0c35eebf=""
                                                     class="picture responsive-image"><img
                                                         data-v-1724b1a7=""
-                                                        src="{{ URL::asset('assets/images/modelos/7X/manejo_7x.avif')}}"
-                                                        loading="lazy" alt="Zeekr"></picture>
+                                                        src="{{ URL::asset('assets/images/modelos/7X/manejo_7x.avif')}}" alt="Zeekr"></picture>
                                             </div>
                                             <div data-v-0c35eebf="" class="ms-item-title body5">ZEEKR 7X</div>
                                         </li>

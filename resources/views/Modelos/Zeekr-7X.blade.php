@@ -706,7 +706,7 @@
             <picture class="picture intro-background" style="" data-v-7c8031b7 data-v-1724b1a7>
                 <source srcset="{{ URL::asset('assets/images/modelos/7X/1745917602-zeekr-is-coming-to-europe_0628.webp')}}" media="(min-width: 992px)" data-v-1724b1a7>
                 <source srcset="{{ URL::asset('assets/images/modelos/7X/143653/1745917602-bg.jpg')}}" media="(min-width: 576px)" data-v-1724b1a7>
-                <img src="{{ URL::asset('assets/images/modelos/7X/1745917602-mock-up.webp')}}" loading="lazy" alt="Zeekr" data-v-1724b1a7>
+                <img fetchpriority="high" src="{{ URL::asset('assets/images/modelos/7X/1745917602-mock-up.webp')}}" alt="Zeekr" data-v-1724b1a7>
             </picture>
             <div class="intro-wrapper" data-v-7c8031b7>
                 <div class="intro-content" data-v-7c8031b7>
