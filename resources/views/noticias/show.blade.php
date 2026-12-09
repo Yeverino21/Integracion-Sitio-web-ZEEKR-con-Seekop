@@ -387,20 +387,8 @@
         });
     </script>
 
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/ResponsiveImage.CLAqZGKU.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/ResponsiveVideo.CZReGpPT.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/Cover.BUZtEaCV.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/ImageGrid.BDcRQZEu.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/TableOfPost.CV8XxpZH.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/_id_.BifEYyoA.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/Notification.DLnV_HCK.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/Logo.D7JB_zJT.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/Responsive.XZZLbr3I.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/RegionSelector.KOavmoSW.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/Accordion.CLaIZCEU.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/RegionSelectorMobile.DYCeBRff.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/Navigation.CoJSxYuW.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/Footer.BEom8RNW.css') }}">   
+    {{-- [CWV] 19 hojas de estilo unidas en un solo archivo (mismo orden); 1 externas daban 404 y no se aplicaban --}}
+    <link rel="stylesheet" href="{{ URL::asset('assets/css/bundles/noticias-show.css') }}?v={{ filemtime(base_path('assets/css/bundles/noticias-show.css')) }}">
 
 
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/DN73LJdt.js') }}">
@@ -418,7 +406,6 @@
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/CBLBhqTl.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/DWYPAYBj.js') }}">
 
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/ModelSelector.DewzI8Ld.css') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/DZq5pO3h.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/Dog1KyQ-.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/C7L8ajra.js') }}">
@@ -426,7 +413,6 @@
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/TDtrdbi3.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/DnQzlDxJ.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/DlmCkh0S.js') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/test-drive.DUu4YZwv.css') }}">
 
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/sNVMf42A.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/DzSynUpK.js') }}">
@@ -440,10 +426,7 @@
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/CSWm9v4M.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/_VPdIXP7.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/CX1y20xj.js') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/Table.DcVQeZgC.') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/ComplexEditor.aoyZHBLO.css') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/servicio/k8QoyG-s.js') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/servicio/policy.BwpY_OVr.css') }}">
 
 @endsection
 

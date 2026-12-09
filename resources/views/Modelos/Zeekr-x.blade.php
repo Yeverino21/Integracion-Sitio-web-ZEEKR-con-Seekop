@@ -720,72 +720,16 @@
   </style>
   
   
-  <link rel="stylesheet" href="{{ URL::asset('assets/css/modelx/entry.C5UMiXjq.css')}}">
-  <link rel="stylesheet" href="{{ URL::asset('assets/css/modelx/CookiesSettings.DsUKuXSF.css')}}">
-  <link rel="stylesheet" href="{{ URL::asset('assets/css/modelx/Customise.ARhFhHWG.css')}}">  
+  {{-- [CWV] 58 hojas de estilo unidas en un solo archivo (mismo orden); 0 externas daban 404 y no se aplicaban --}}
+  <link rel="stylesheet" href="{{ URL::asset('assets/css/bundles/zx.css') }}?v={{ filemtime(base_path('assets/css/bundles/zx.css')) }}">
   {{-- <link rel="icon" href="https://www.zeekrlife.com/es-mx/favicon.png"> --}}
   {{-- <script type="module" src="{{ URL::asset('assets/js/D8Lf9_ut.js') }}" crossorigin=""></script>  --}}
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Notification.DLnV_HCK.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Logo.C6K-Wcvr.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Responsive.XZZLbr3I.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/RegionSelector.KOavmoSW.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Accordion.CLaIZCEU.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/RegionSelectorMobile.DYCeBRff.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Navigation.CLQtq9Hz.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/SimpleCta.DhwfYBFd.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Footer.BEom8RNW.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/AccordionStyle1.Cs-nSyeP.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/StickyButton.BVX1jOFK.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/ResponsiveVideo.fKPCiDCh.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/ResponsiveImage.CtRZ4oZa.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/SwiperBanner.C2LI2116.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/pagination.C23OCvus.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/VehicleFullScreen.BZtabk1p.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/VehicleDoubleRow.wBgIR-pv.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/VehicleModel.flnUe6n1.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/News.Br39XGgG.css')}}">
 
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/ModelSelector.DewzI8Ld.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/test-drive.CnsGLCiK.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Popover.SXIJvEFl.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Intro.CRxC9y4I.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/StickyNavigation.DKFZALq2.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Quote.a5HoHsRb.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Scrollbar.CvwNHdMY.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/GridCard.C65JGeqY.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/CarShow.BjCIHsN4.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/CarouselModal.l_u_97MH.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/ModalCard.CEHrOjm2.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/MediaCarousel.DW5E2AF-.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Cover.BUZtEaCV.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Performance.BUMrRSB9.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Carousel1.M-qL4tZS.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/GridIntroItem.BxLCe5hz.css')}}">
   <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/modelx/DKEfzVcN.js')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/GridIntro.cR7yIDiS.css')}}">
   <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/modelx/DlBD78Tk.js')}}">
   <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/modelx/cwkwuLiM.js')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/ProductManual.BXFWwALo.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/Comparison.BECwTwMR.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/modelx/swiper.BkhtZMPQ.css')}}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Table.DcVQeZgC.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ComplexEditor.aoyZHBLO.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/policy.BwpY_OVr.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/SwiperBannerV1.DHTFTuc7.css') }}">
   <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/DZdR0iV_.js') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/StickyNavigation.BeR260Ux.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/CarShowV1.dn4F49UA.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Scrollbar.CvwNHdMY.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/CarouselModal.l_u_97MH.css') }}">
   <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/DLptD0ui.js') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ModalCard.CEHrOjm2.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ContentGrid.DIarpp-_.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/CoverV1.22sveZX6.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/GridIntroItem.Rv8SDtSv.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/GridIntro.YPApS8ma.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/CarouselV1.DnwRAcq4.css') }}">
-  <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ServiceV1.BY7t5_af.css') }}">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   {{-- [CWV] jQuery ya lo carga el layout al final del body (antes bloqueaba el render desde el head); los $(document).ready del contenido quedan en cola --}}
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>{{-- [CWV] defer: se usa dentro de document.ready --}}
 @endsection

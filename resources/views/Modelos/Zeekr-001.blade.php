@@ -671,37 +671,8 @@
     
     <style>.gi-item-icon:active svg circle[data-v-6ba6fcc2]{stroke:#fff4e2;fill:#fff4e2}.gi-item-icon:active svg path[data-v-6ba6fcc2]:first-of-type{stroke:#fff}.gi-item-icon:active svg path[data-v-6ba6fcc2]:last-of-type{stroke:#000}.gi-item .v-enter-active[data-v-6ba6fcc2],.gi-item .v-leave-active[data-v-6ba6fcc2]{transition:opacity .5s ease}</style>
     
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Notification.DLnV_HCK.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Logo.C6K-Wcvr.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Responsive.XZZLbr3I.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/RegionSelector.KOavmoSW.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Accordion.CLaIZCEU.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/RegionSelectorMobile.DYCeBRff.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Navigation.CLQtq9Hz.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/SimpleCta.DhwfYBFd.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Footer.BEom8RNW.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/AccordionStyle1.Cs-nSyeP.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/StickyButton.BVX1jOFK.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/ResponsiveVideo.fKPCiDCh.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/ResponsiveImage.CtRZ4oZa.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Popover.SXIJvEFl.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Intro.CRxC9y4I.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/StickyNavigation.DKFZALq2.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Quote.a5HoHsRb.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Scrollbar.CvwNHdMY.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/GridCard.C65JGeqY.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/CarShow.BjCIHsN4.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/CarouselModal.l_u_97MH.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/MediaCarousel.DW5E2AF-.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Cover.BUZtEaCV.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Performance.BUMrRSB9.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Carousel1.M-qL4tZS.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/GridIntroItem.BxLCe5hz.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/GridIntro.cR7yIDiS.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/ProductManual.BXFWwALo.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/Comparison.BECwTwMR.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/pagination.C23OCvus.css">
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/swiper.BkhtZMPQ.css">
+    {{-- [CWV] 33 hojas de estilo unidas en un solo archivo (mismo orden); 14 externas daban 404 y no se aplicaban --}}
+    <link rel="stylesheet" href="{{ URL::asset('assets/css/bundles/z001.css') }}?v={{ filemtime(base_path('assets/css/bundles/z001.css')) }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/BfZ7xikT.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/BhQQHmiI.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/CAW8LbmL.js">
@@ -713,7 +684,6 @@
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/DwYtr92K.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/BRe72adO.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/D_gLXHdL.js"> --}}
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/ModelSelector.DewzI8Ld.css">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/CxzqIrZA.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/CS60Um7L.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/olNe0JUl.js">
@@ -721,7 +691,6 @@
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/TDtrdbi3.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/DZ78Fj64.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/DYN9gMRd.js"> --}}
-    <link rel="stylesheet" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/test-drive.CnsGLCiK.css">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/DWQDfHjy.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/BHZM-TUq.js">
     <link rel="modulepreload" as="script" crossorigin="" href="https://www.zeekrlife.com/es-mx/_nuxt/O-ZNeQh1.js">

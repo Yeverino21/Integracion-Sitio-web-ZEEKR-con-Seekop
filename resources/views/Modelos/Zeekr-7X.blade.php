@@ -591,9 +591,8 @@
     }
     </style>
     
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/model7x/entry.C5UMiXjq.css') }}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/model7x/CookiesSettings.DsUKuXSF.css') }}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/model7x/Customise.ARhFhHWG.css') }}">
+    {{-- [CWV] 3 hojas de estilo unidas en un solo archivo (mismo orden); 0 externas daban 404 y no se aplicaban --}}
+    <link rel="stylesheet" href="{{ URL::asset('assets/css/bundles/z7x-a.css') }}?v={{ filemtime(base_path('assets/css/bundles/z7x-a.css')) }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/k-OoDXOo.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/BeVQipwo.js') }}">
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/CjvzHAil.js') }}">
@@ -648,25 +647,10 @@
         });
     </script>
     
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Notification.DLnV_HCK.css') }}">
+    {{-- [CWV] 35 hojas de estilo unidas en un solo archivo (mismo orden); 0 externas daban 404 y no se aplicaban --}}
+    <link rel="stylesheet" href="{{ URL::asset('assets/css/bundles/z7x-b.css') }}?v={{ filemtime(base_path('assets/css/bundles/z7x-b.css')) }}">
     {{-- <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Logo.CIbHF9WY.css') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Responsive.XZZLbr3I.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/RegionSelector.KOavmoSW.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Accordion.CLaIZCEU.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/RegionSelectorMobile.DYCeBRff.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Navigation.CoJSxYuW.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/SimpleCta.DhwfYBFd.css') }}">
     {{-- <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Footer.BXJ-WWx3.css') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/AccordionStyle1.Cs-nSyeP.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/StickyButton.BVX1jOFK.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ResponsiveVideo.CZReGpPT.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ResponsiveImage.CLAqZGKU.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/SwiperBanner.C2LI2116.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/pagination.C23OCvus.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/VehicleFullScreen.BZtabk1p.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/VehicleDoubleRow.wBgIR-pv.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/VehicleModel.flnUe6n1.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/News.Br39XGgG.css') }}">
 
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/DooEJzQ4.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/C_RxFbzR.js') }}"> --}}
@@ -686,50 +670,32 @@
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/D8uCoLEF.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/BtfR6RlY.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/DvoIPcPP.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Cover.BUZtEaCV.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/BlUjID8l.js') }}"> --}}
     {{-- <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ImageGrid.BDcRQZEu.css') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/BFkGoEP7.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/TableOfPost.CV8XxpZH.css') }}">
     {{-- <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/_id_.CniliEP9.css') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/C5Ce9xGU.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/s0G4mMFR.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/mxAlsbZM.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/_8FnoMrp.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Table.DcVQeZgC.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ComplexEditor.aoyZHBLO.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/yTemC_lc.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/policy.BwpY_OVr.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/Pald_mw0.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/SwiperBannerV1.DHTFTuc7.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/Cx4vMjKJ.js') }}"> --}}
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/DZdR0iV_.js') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/StickyNavigation.BeR260Ux.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/n39e7shZ.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/CarShowV1.dn4F49UA.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/Be6eX9Bu.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/BqFFu_-A.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/OqLrUYez.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/Scrollbar.CvwNHdMY.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/CarouselModal.l_u_97MH.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/iFnMVxs0.js') }}"> --}}
     <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/DLptD0ui.js') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ModalCard.CEHrOjm2.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ContentGrid.DIarpp-_.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/c8TA42TF.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/CoverV1.22sveZX6.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/DGvo1MYk.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/MJpGUlvm.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/GridIntroItem.Rv8SDtSv.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/GridIntro.YPApS8ma.css') }}">
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/DtKXcSnb.js') }}"> --}}
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/CarouselV1.DnwRAcq4.css') }}">
-    <link rel="stylesheet" crossorigin="" href="{{ URL::asset('assets/css/model7x/ServiceV1.BY7t5_af.css') }}">
 
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/DVeWd2-W.js') }}"> --}}
     {{-- <link rel="modulepreload" as="script" crossorigin="" href="{{ URL::asset('assets/css/model7x/Bx5w5IPl.js') }}">     --}}
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     {{-- [CWV] jQuery ya lo carga el layout al final del body (antes bloqueaba el render desde el head); los $(document).ready del contenido quedan en cola --}}
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>{{-- [CWV] defer: se usa dentro de document.ready --}}
     @endsection
