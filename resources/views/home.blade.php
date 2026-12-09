@@ -118,7 +118,7 @@
         <div id="carousel" class="owl-carousel owl-theme">
             
             <div class="carousel-item-a intro-item bg-video">
-                <video autoplay muted loop playsinline class="bg-video-element">
+                <video autoplay muted loop playsinline preload="none" class="bg-video-element" poster="{{ URL::asset('assets/images/home/barnner/poster-7x.webp') }}">
                     {{-- [CWV] Video diferido: se carga al terminar la pagina (9.2 MB) --}}
                     <source data-src="{{ URL::asset('assets/images/home/barnner/Zeekr-7X.webm') }}" type="video/webm">
                 </video>
@@ -253,7 +253,7 @@
             
         
             <div class="carousel-item-a intro-item bg-video">
-                <video autoplay muted loop playsinline class="bg-video-element">
+                <video autoplay muted loop playsinline preload="none" class="bg-video-element" poster="{{ URL::asset('assets/images/home/barnner/poster-001.webp') }}">
                     {{-- [CWV] Video diferido (8.2 MB) --}}
                     <source data-src="assets/videos/zeekr_001.mp4" type="video/mp4">
                 </video>
@@ -277,7 +277,7 @@
             </div>
 
             <div class="carousel-item-a intro-item bg-video">
-                <video autoplay muted loop playsinline class="bg-video-element">
+                <video autoplay muted loop playsinline preload="none" class="bg-video-element" poster="{{ URL::asset('assets/images/home/barnner/poster-x.webp') }}">
                     {{-- [CWV] Video diferido (9.8 MB) --}}
                     <source data-src="assets/videos/ZEEKR_X.mp4" type="video/mp4">
                 </video>

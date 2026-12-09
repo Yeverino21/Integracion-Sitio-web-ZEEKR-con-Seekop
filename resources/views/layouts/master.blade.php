@@ -970,28 +970,53 @@
           });
       </script>
     @yield('modal')
-    {{-- [CWV] Videos del hero: se cargan en DOMContentLoaded (el DOM ya esta listo y los
-         slides visibles empiezan a reproducirse en segundos). Esperar al evento 'load'
-         tardaba ~70s en redes lentas y el 4to banner quedaba en blanco. --}}
+    {{-- [CWV] Videos del hero. Antes se descargaban TODOS a la vez en DOMContentLoaded
+         (incluidos los clones que crea owl-carousel con loop: ~14 MB en movil compitiendo
+         con el LCP). Ahora:
+           - Cada video tiene poster ligero (5-15 KB), asi el slide nunca queda en blanco.
+           - Solo se descarga el video del slide VISIBLE, al terminar la carga de la pagina
+             o como maximo 3.5 s despues de DOMContentLoaded (redes lentas).
+           - Al cambiar de slide se descarga el del nuevo slide visible.
+           - Videos fuera de un carrusel se cargan igual que antes. --}}
     <script>
         (function () {
-            function loadHeroVideos() {
-                document.querySelectorAll('video source[data-src]').forEach(function (s) {
-                    s.src = s.getAttribute('data-src');
-                    var v = s.parentElement;
-                    if (v) {
-                        try {
-                            v.load();
-                            var p = v.play();
-                            if (p && p.catch) { p.catch(function () {}); }
-                        } catch (e) {}
-                    }
+            var started = false;
+            function loadVideo(v) {
+                var sources = v.querySelectorAll('source[data-src]');
+                if (sources.length) {
+                    sources.forEach(function (s) {
+                        s.src = s.getAttribute('data-src');
+                        s.removeAttribute('data-src');
+                    });
+                    try { v.load(); } catch (e) {}
+                }
+                try {
+                    var p = v.play();
+                    if (p && p.catch) { p.catch(function () {}); }
+                } catch (e) {}
+            }
+            function loadActive(carousel) {
+                carousel.querySelectorAll('.owl-item.active video').forEach(loadVideo);
+            }
+            function start() {
+                if (started) { return; }
+                started = true;
+                document.querySelectorAll('video').forEach(function (v) {
+                    if (!v.closest('.owl-carousel')) { loadVideo(v); }
+                });
+                document.querySelectorAll('.owl-carousel').forEach(loadActive);
+            }
+            if (window.jQuery) {
+                jQuery(document).on('initialized.owl.carousel translated.owl.carousel', '.owl-carousel', function () {
+                    if (started) { loadActive(this); }
                 });
             }
+            window.addEventListener('load', start);
+            function fallback() { setTimeout(start, 3500); }
             if (document.readyState === 'loading') {
-                document.addEventListener('DOMContentLoaded', loadHeroVideos);
+                document.addEventListener('DOMContentLoaded', fallback);
             } else {
-                loadHeroVideos();
+                fallback();
             }
             // El widget de chat sigue diferido hasta 'load' para no competir con el LCP
             window.addEventListener('load', function () {
