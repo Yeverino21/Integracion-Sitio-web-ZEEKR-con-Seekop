@@ -247,7 +247,21 @@
                             </div>
                         </div>
                         <div class="calculator-img">
-                            <img id="modeloImagen" src=""
+                            {{-- [CWV] La imagen del primer modelo va desde el HTML (antes la ponia el JS al
+                                 cargar: LCP tardio) y con su proporcion reservada (evita el salto CLS).
+                                 aspect-ratio "auto": al cambiar de modelo usa la proporcion real de la nueva imagen. --}}
+                            @php
+                                $__first = collect($modelos)->first();
+                                $__img = '';
+                                if ($__first && $__first->Imagen) {
+                                    $__w = preg_replace('/\.(png|jpe?g)$/i', '.webp', (string) $__first->Imagen);
+                                    $__img = is_file(base_path($__w)) ? $__w : $__first->Imagen;
+                                }
+                                $__dim = ($__img && is_file(base_path($__img))) ? @getimagesize(base_path($__img)) : null;
+                            @endphp
+                            <img id="modeloImagen" src="{{ $__img ? asset($__img) : '' }}"
+                                @if ($__dim) style="aspect-ratio: auto {{ $__dim[0] }} / {{ $__dim[1] }}" @endif
+                                fetchpriority="high"
                                 alt="Modelo seleccionado">
                         </div>
                     </div>

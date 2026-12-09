@@ -952,7 +952,7 @@
                                             <div data-v-df39d596="" class="desc">
                                                 <div data-v-df39d596="" class="desc-title">ZEEKR 001</div>
                                             </div><img data-v-df39d596="" class="img-icon"
-                                                src="https://conf.zeekr.com.mx/_nuxt/model-001._CgANNYr.png" alt="ZEEKR 001">
+                                                src="{{ URL::asset('assets/images/configurador/modelos/model-001.webp') }}" style="aspect-ratio: auto 794 / 528" alt="ZEEKR 001">{{-- [CWV] local WebP 27 KB (antes 111 KB externo) y proporcion reservada --}}
                                         </div>
                                     </div>
                                     <div data-v-df39d596="" class="img-wrap">
@@ -960,7 +960,7 @@
                                             <div data-v-df39d596="" class="desc">
                                                 <div data-v-df39d596="" class="desc-title">ZEEKR X</div>
                                             </div><img data-v-df39d596="" class="img-icon"
-                                                src="https://conf.zeekr.com.mx/_nuxt/model-x.m78m1D4I.png" alt="ZEEKR X">
+                                                src="{{ URL::asset('assets/images/configurador/modelos/model-x.webp') }}" style="aspect-ratio: auto 754 / 501" alt="ZEEKR X">{{-- [CWV] local WebP 23 KB (antes 153 KB externo) --}}
                                         </div>
                                     </div>
                                     <div data-v-df39d596="" class="img-wrap">
@@ -968,7 +968,7 @@
                                             <div data-v-df39d596="" class="desc">
                                                 <div data-v-df39d596="" class="desc-title">ZEEKR 7X</div>
                                             </div><img data-v-df39d596="" class="img-icon"
-                                                src="https://conf.zeekr.com.mx/_nuxt/model-7x.CzZGg5IZ.jpg" alt="ZEEKR 7X">
+                                                src="{{ URL::asset('assets/images/configurador/modelos/model-7x.webp') }}" style="aspect-ratio: auto 834 / 469" alt="ZEEKR 7X">{{-- [CWV] local WebP 29 KB (antes 724 KB externo, 5419 px de ancho) --}}
                                         </div>
                                     </div>
                                 </div>
