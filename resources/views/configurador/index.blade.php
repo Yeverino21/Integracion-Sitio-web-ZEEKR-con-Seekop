@@ -134,24 +134,23 @@
                 transform: rotate(360deg);
             }
         }
+
+        /* Panel "Seleccionar modelo": el JS le pone 471px fijos (medida de escritorio);
+           en celular se salia de la pantalla y cortaba texto y fotos. */
+        #modal_model {
+            max-width: 100vw;
+        }
     </style>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>ZEEKR</title>
 
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/entry.Da7qhl78.css')}}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/index.DbyzNYqe.css')}}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/index.B9o8nw3I.css')}}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/index.BgyC-ysK.css')}}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/index.vqzCtlbx.css')}}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/zeekrCheckbox.DQXm6Q1o.css')}}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/zeekrModal.DROKSgHv.css')}}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/index.DmQN-LZn.css')}}">
-    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/configurador.css')}}">
-    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    {{-- [CWV] Los 9 CSS del configurador unidos en uno (mismo orden): 1 peticion en vez de 9 --}}
+    <link rel="stylesheet" href="{{ URL::asset('assets/css/configurador/configurador.bundle.css')}}?v={{ filemtime(public_path('../assets/css/configurador/configurador.bundle.css')) }}">
+    {{-- [CWV] Swiper fijo en 14.5.0 (la version que ya usaba unpkg sin numero) --}}
+    <link rel="stylesheet" href="https://unpkg.com/swiper@14.5.0/swiper-bundle.min.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    {{-- [CWV] Fuera del head jQuery y Swiper v11: bloqueaban el render y se cargaban otra vez al final --}}
 
 
 </head>
@@ -507,9 +506,10 @@
                                 <div data-v-84b24796="" class="product-option-3">
                                     <div data-v-84b24796="" class="img _g-button-Z001S001 img_active" fit="contain" _g-value="Body Colour">
                                         <div data-v-84b24796="" class="van-image van-image--round img_img">
-                                            <img alt="" class="van-image__img"
-                                                data-src=""
-                                                src=""
+                                            {{-- Imagen inicial = color por defecto (ZEEKR 001 Phantom Black); antes src="" mostraba imagen rota --}}
+                                            <img alt="Body Colour" class="van-image__img"
+                                                data-src="assets/images/configurador/001/flagship_awd/accesorios/Body_Colour.png"
+                                                src="assets/images/configurador/001/flagship_awd/accesorios/Body_Colour.png"
                                                 lazy="loaded" style="object-fit: contain;">
                                         </div>
                                     </div>
@@ -1186,7 +1186,7 @@
 
 
     </script>
-    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/swiper@14.5.0/swiper-bundle.min.js"></script>
     <script>
     $(document).ready(function() {
         // Inicializa el slider Swiper
