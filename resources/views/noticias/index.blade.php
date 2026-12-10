@@ -33,7 +33,7 @@
                 <div class="col-12 col-md-6 col-lg-4 mb-4">
                     <div class="card">
                         <img src="{{ URL::asset('assets/images/noticias') }}/{{ $noticia->slug }}/{{ $noticia->foto }}"
-                            class="card-img-top" alt="Post 1">
+                            class="card-img-top" alt="Post 1" @if ($loop->index >= 3) loading="lazy" @elseif ($loop->first) fetchpriority="high" @endif>
                         <div class="card-body">
                             <h5 class="card-title">{{ $noticia->titulo }}</h5>
                             <p class="text-muted">

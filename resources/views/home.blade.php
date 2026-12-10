@@ -118,7 +118,7 @@
         <div id="carousel" class="owl-carousel owl-theme">
             
             <div class="carousel-item-a intro-item bg-video">
-                <video autoplay muted loop playsinline class="bg-video-element">
+                <video autoplay muted loop playsinline preload="none" class="bg-video-element" poster="{{ URL::asset('assets/images/home/barnner/poster-7x.webp') }}">
                     {{-- [CWV] Video diferido: se carga al terminar la pagina (9.2 MB) --}}
                     <source data-src="{{ URL::asset('assets/images/home/barnner/Zeekr-7X.webm') }}" type="video/webm">
                 </video>
@@ -150,7 +150,7 @@
             
             
             <!--<div class="carousel-item-a intro-item bg-image"-->
-            <!--    style="background-image: url('assets/images/home/barnner/2.jpeg')">-->
+            <!--    style="background-image: url('assets/images/home/barnner/2.webp')">-->
             <!--    <div class="overlay"></div>-->
             <!--    <div class="cover-content">-->
             <!--        <div class="cover-content-wrapper">-->
@@ -209,7 +209,7 @@
             </div>
 
             <!--{{-- <div class="carousel-item-a intro-item bg-image"-->
-            <!--    style="background-image: url('assets/images/home/barnner/Collage.png')">-->
+            <!--    style="background-image: url('assets/images/home/barnner/Collage.webp')">-->
             <!--    <div class="overlay"></div>-->
             <!--    <div class="cover-content">-->
             <!--        <div class="cover-content-wrapper">-->
@@ -253,7 +253,7 @@
             
         
             <div class="carousel-item-a intro-item bg-video">
-                <video autoplay muted loop playsinline class="bg-video-element">
+                <video autoplay muted loop playsinline preload="none" class="bg-video-element" poster="{{ URL::asset('assets/images/home/barnner/poster-001.webp') }}">
                     {{-- [CWV] Video diferido (8.2 MB) --}}
                     <source data-src="assets/videos/zeekr_001.mp4" type="video/mp4">
                 </video>
@@ -277,7 +277,7 @@
             </div>
 
             <div class="carousel-item-a intro-item bg-video">
-                <video autoplay muted loop playsinline class="bg-video-element">
+                <video autoplay muted loop playsinline preload="none" class="bg-video-element" poster="{{ URL::asset('assets/images/home/barnner/poster-x.webp') }}">
                     {{-- [CWV] Video diferido (9.8 MB) --}}
                     <source data-src="assets/videos/ZEEKR_X.mp4" type="video/mp4">
                 </video>
@@ -394,7 +394,7 @@
                     media="(min-width: 576px)">
                 {{-- [CWV] mock-up.jpg venia de datocms-assets.com sin optimizar: 1217 KB.
                      Ya existe copia local identica (780x1688) en 182 KB. Ahorro: 1035 KB. --}}
-                <img data-v-93c0a6d8="" src="{{ URL::asset('assets/images/modelos/7X/1745917602-mock-up.jpg') }}"
+                <img data-v-93c0a6d8="" src="{{ URL::asset('assets/images/modelos/7X/1745917602-mock-up.webp') }}"
                     alt="Zeekr Interlomas" loading="lazy">
             </picture>
         </figure>
@@ -657,8 +657,8 @@
 
 
 @section('js')
-    <script src="{{ URL::asset('assets/js/menu/jquery.min.js') }}"></script>
+    {{-- [CWV] jQuery 3.3.1 duplicado eliminado: el layout ya carga jQuery 3.6 --}}
     <script src="{{ URL::asset('assets/js/barner/popper.min.js') }}"></script>
     <script src="{{ URL::asset('assets/js/barner/owl.carousel.min.js') }}"></script>
-    <script src="{{ URL::asset('assets/js/barner/scrollreveal.min.js') }}"></script>
+    {{-- [CWV] ScrollReveal 3.3.6 duplicado eliminado: el layout carga la 4.x y es la que usa main.js --}}
 @endsection

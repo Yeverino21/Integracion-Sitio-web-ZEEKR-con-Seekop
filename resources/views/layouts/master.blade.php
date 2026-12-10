@@ -3,18 +3,54 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {{-- [CWV] Cola de "document ready" mientras jQuery carga al final del body.
+         Permite que los scripts del contenido usen $(document).ready(fn), $(fn) o
+         jQuery(function($){...}) sin cargar jQuery de forma bloqueante en el <head>.
+         Cuando el jQuery real carga, se ejecuta la cola (ver mas abajo). --}}
+    <script>
+      (function (w, d) {
+        if (w.jQuery) { return; }
+        var q = w.__jqReadyQueue = [];
+        var shim = function (a) {
+          if (typeof a === 'function') { q.push(a); return; }
+          return { ready: function (f) { q.push(f); } };
+        };
+        w.$ = w.jQuery = shim;
+      })(window, document);
+    </script>
     {{-- [CWV] Preconnect: abre la conexion (DNS+TCP+TLS) a los dominios de recursos
          criticos mientras el navegador parsea el HTML. dns-prefetch solo resuelve el
          DNS de los scripts diferidos (se cargan al final de la pagina). --}}
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="preconnect" href="https://code.jquery.com">
-    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="preconnect" href="https://www.datocms-assets.com">{{-- [CWV] imagen LCP de los modelos y fotos del menu --}}
     <link rel="dns-prefetch" href="https://connect.facebook.net">
     <link rel="dns-prefetch" href="https://cdn.respond.io">
     <link rel="dns-prefetch" href="https://unpkg.com">
     <link rel="dns-prefetch" href="https://www.google.com">
-    <!-- Google tag (gtag.js) --> 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RSVFW3VW3"></script> 
+    <!-- [CWV] Terceros diferidos: gtag.js (GA4), GTM y Meta Pixel se descargan en la primera
+         interaccion (scroll, toque, tecla, mouse) o 5 s despues de 'load', lo que pase antes.
+         Las llamadas gtag()/dataLayer/fbq() de abajo quedan en cola y se envian al cargar. -->
+    <script>
+      (function (w, d) {
+        var done = false;
+        function add(src) { var s = d.createElement('script'); s.async = true; s.src = src; d.head.appendChild(s); }
+        function load() {
+          if (done) { return; }
+          done = true;
+          add('https://www.googletagmanager.com/gtag/js?id=G-4RSVFW3VW3');
+          add('https://www.googletagmanager.com/gtm.js?id=GTM-MLVWDNML');
+          add('https://connect.facebook.net/en_US/fbevents.js');
+        }
+        w.__loadThirdParty = load;
+        ['scroll', 'pointerdown', 'touchstart', 'keydown', 'mousemove'].forEach(function (e) {
+          w.addEventListener(e, load, { once: true, passive: true });
+        });
+        w.addEventListener('load', function () { setTimeout(load, 5000); });
+      })(window, document);
+    </script>
+    <!-- Google tag (gtag.js) -->
     <script>
       window.dataLayer = window.dataLayer || []; 
       function gtag(){dataLayer.push(arguments);} 
@@ -29,28 +65,20 @@
   
   <!-- Google Tag Manager -->
   <script>
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-      })(window,document,'script','dataLayer','GTM-MLVWDNML');
+    // [CWV] Solo el evento de arranque; gtm.js lo descarga __loadThirdParty
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
   </script>
 <!-- End Google Tag Manager -->
  <!-- Meta Pixel Code -->
 <script>
-    // [CWV] Se difiere hasta que la pagina termine de cargar para no competir con el LCP
-    window.addEventListener('load', function () {
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    // [CWV] Cola de fbq (snippet oficial sin la descarga); fbevents.js lo descarga __loadThirdParty
+    !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};
     if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
+    n.queue=[];}(window);
     fbq('init', '976393137859693');
     fbq('track', 'PageView');
-    });
     </script>
     <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=976393137859693&ev=PageView&noscript=1"
 /></noscript>
@@ -121,7 +149,7 @@
 
   <link rel="icon" href="{{ URL::asset('favicon.png') }}">
   @include('partials.styles')
-  <link href="{{ URL::asset('assets/css/master.css') }}" rel="stylesheet" /> {{-- [CWV] CSS principal externo y cacheable --}}
+  <link href="{{ URL::asset('assets/css/master.min.css') }}?v={{ filemtime(public_path('../assets/css/master.min.css')) }}" rel="stylesheet" /> {{-- [CWV] CSS principal externo y cacheable --}}
   {{-- [CWV] Precarga de fuentes Noto Sans Arabic eliminada: 520 KB que no se usan en texto latino --}}
 
   
@@ -209,7 +237,7 @@
 </head>
 
 
-<body style="">
+<body style="" data-bs-no-jquery>{{-- [CWV] Bootstrap 5 va con defer: que no sobrescriba los plugins jQuery de Bootstrap 4 --}}
   <!-- Google Tag Manager (noscript) -->
   <noscript>
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MLVWDNML"  height="0" width="0" style="display:none;visibility:hidden"></iframe>
@@ -544,14 +572,50 @@
       @include('partials.scripts')
       <!-- jQuery (Debe ir primero) -->
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
+    <script>
+      {{-- [CWV] Ejecuta los "ready" que se encolaron antes de que cargara jQuery --}}
+      (window.__jqReadyQueue || []).forEach(function (f) { jQuery(f); });
+      window.__jqReadyQueue = [];
+    </script>
+
       @yield('js')
      <script src="{{ URL::asset('assets/js/menu/bootstrap.min.js') }}"></script>
      <!-- ScrollReveal desde CDN -->
     <script src="https://unpkg.com/scrollreveal" defer></script>
       <script src="{{ URL::asset('assets/js/main.js') }}" defer></script>
       <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
-      <script src="https://www.google.com/recaptcha/api.js?render={{ config('services.recaptcha.site_key') }}" defer></script>
+      {{-- [CWV] reCAPTCHA (~400 KB de JS) bajo demanda: se descarga con la primera
+           interaccion del usuario (scroll, toque, tecla, foco) en vez de en cada carga.
+           Mientras tanto grecaptcha.ready(fn) queda en cola (patron documentado por Google
+           via ___grecaptcha_cfg.fns) y se ejecuta al cargar, asi ningun envio falla.
+           Si la vista ya incluye su propio api.js (contacto, prueba de manejo) no se hace nada. --}}
+      <script>
+        (function (w, d) {
+          if (d.querySelector('script[src*="recaptcha/api.js"]')) { return; }
+          var SRC = 'https://www.google.com/recaptcha/api.js?render={{ config('services.recaptcha.site_key') }}';
+          var loaded = false;
+          var EVENTS = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'focusin', 'mousemove'];
+          function load() {
+            if (loaded) { return; }
+            loaded = true;
+            EVENTS.forEach(function (e) { w.removeEventListener(e, load, true); });
+            var s = d.createElement('script');
+            s.src = SRC; s.async = true;
+            d.head.appendChild(s);
+          }
+          if (typeof w.grecaptcha === 'undefined') {
+            w.grecaptcha = {
+              ready: function (cb) {
+                var c = '___grecaptcha_cfg';
+                w[c] = w[c] || {};
+                (w[c].fns = w[c].fns || []).push(cb);
+                load();
+              }
+            };
+          }
+          EVENTS.forEach(function (e) { w.addEventListener(e, load, { capture: true, passive: true }); });
+        })(window, document);
+      </script>
       <script>
 
         // Método extra para regex
@@ -970,28 +1034,61 @@
           });
       </script>
     @yield('modal')
-    {{-- [CWV] Videos del hero: se cargan en DOMContentLoaded (el DOM ya esta listo y los
-         slides visibles empiezan a reproducirse en segundos). Esperar al evento 'load'
-         tardaba ~70s en redes lentas y el 4to banner quedaba en blanco. --}}
+    {{-- [CWV] Videos del hero. Antes se descargaban TODOS a la vez en DOMContentLoaded
+         (incluidos los clones que crea owl-carousel con loop: ~14 MB en movil compitiendo
+         con el LCP). Ahora:
+           - Cada video tiene poster ligero (5-15 KB), asi el slide nunca queda en blanco.
+           - Solo se descarga el video del slide VISIBLE, al terminar la carga de la pagina
+             o como maximo 3.5 s despues de DOMContentLoaded (redes lentas).
+           - Al cambiar de slide se descarga el del nuevo slide visible.
+           - Videos fuera de un carrusel se cargan igual que antes. --}}
     <script>
         (function () {
-            function loadHeroVideos() {
-                document.querySelectorAll('video source[data-src]').forEach(function (s) {
-                    s.src = s.getAttribute('data-src');
-                    var v = s.parentElement;
-                    if (v) {
-                        try {
-                            v.load();
-                            var p = v.play();
-                            if (p && p.catch) { p.catch(function () {}); }
-                        } catch (e) {}
-                    }
+            var started = false;
+            function loadVideo(v) {
+                var sources = v.querySelectorAll('source[data-src]');
+                if (sources.length) {
+                    sources.forEach(function (s) {
+                        s.src = s.getAttribute('data-src');
+                        s.removeAttribute('data-src');
+                    });
+                    try { v.load(); } catch (e) {}
+                }
+                try {
+                    var p = v.play();
+                    if (p && p.catch) { p.catch(function () {}); }
+                } catch (e) {}
+            }
+            function loadActive(carousel) {
+                carousel.querySelectorAll('.owl-item.active video').forEach(loadVideo);
+            }
+            function start() {
+                if (started) { return; }
+                started = true;
+                // Videos fuera de carrusel: se descargan al acercarse a la pantalla (~800 px),
+                // no al cargar la pagina (Zeekr X tenia ~10 MB de video muy abajo).
+                var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
+                    entries.forEach(function (e) {
+                        if (e.isIntersecting) { io.unobserve(e.target); loadVideo(e.target); }
+                    });
+                }, { rootMargin: '800px 0px' }) : null;
+                document.querySelectorAll('video').forEach(function (v) {
+                    if (v.closest('.owl-carousel')) { return; }
+                    if (io && v.querySelector('source[data-src]')) { io.observe(v); } else { loadVideo(v); }
+                });
+                document.querySelectorAll('.owl-carousel').forEach(loadActive);
+            }
+            if (window.jQuery) {
+                jQuery(document).on('initialized.owl.carousel translated.owl.carousel', '.owl-carousel', function () {
+                    if (started) { loadActive(this); }
                 });
             }
+            window.addEventListener('load', start);
+            function fallback() { setTimeout(start, 3500); }
             if (document.readyState === 'loading') {
-                document.addEventListener('DOMContentLoaded', loadHeroVideos);
+                document.addEventListener('DOMContentLoaded', fallback);
             } else {
-                loadHeroVideos();
+                fallback();
             }
             // El widget de chat sigue diferido hasta 'load' para no competir con el LCP
             window.addEventListener('load', function () {
@@ -999,6 +1096,13 @@
                 if (rio && rio.getAttribute('data-src')) {
                     rio.src = rio.getAttribute('data-src');
                 }
+                // Galerias ocultas (.modal-swiper): sus fotos son lazy para no competir con el LCP;
+                // se precargan ya cargada la pagina para que esten listas al abrir la galeria.
+                setTimeout(function () {
+                    document.querySelectorAll('.modal-swiper img[loading="lazy"]').forEach(function (img) {
+                        img.loading = 'eager';
+                    });
+                }, 1500);
             });
         })();
     </script>

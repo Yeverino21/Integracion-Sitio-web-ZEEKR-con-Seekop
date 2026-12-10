@@ -72,108 +72,108 @@ const imagesByColor =  [
             'Phantom Black': {
                 // Colores interiores disponibles para este exterior
                 'Charcoal Black & Stone Grey': [
-                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/1.png", "selected": false },
-                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/2.png", "selected": false },
-                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/3.png", "selected": false },
-                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/4.jpg","selected": true },
-                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/5.jpg", "selected": false }
+                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/1.webp", "selected": false },
+                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/2.webp", "selected": false },
+                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/3.webp", "selected": false },
+                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/4.webp","selected": true },
+                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/5.webp", "selected": false }
                 ],
                 'Midnight Blue & Polar White': [
-                    { "src":"assets/images/configurador/001/sport_rwd/Phantom_Black/1.png", "selected": false },
-                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/6.jpg","selected": true},
-                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/5.jpg", "selected": false }
+                    { "src":"assets/images/configurador/001/sport_rwd/Phantom_Black/1.webp", "selected": false },
+                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/6.webp","selected": true},
+                    { "src": "assets/images/configurador/001/sport_rwd/Phantom_Black/5.webp", "selected": false }
                 ],
                 'Grey & Orange': [
-                    { "src":"assets/images/configurador/001/sport_rwd/Phantom_Black/1.png", "selected": false },
-                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/7.jpg","selected": true}
+                    { "src":"assets/images/configurador/001/sport_rwd/Phantom_Black/1.webp", "selected": false },
+                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Phantom_Black/7.webp","selected": true}
                 ]
             },
             'Tech Grey': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/6.jpg","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/6.webp","selected": true},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/7.jpg","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Tech_Grey/7.webp","selected": true},
                 ]
             },
             'Crystal White': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/5.webp","selected": false},
                 ],                
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/6.jpg","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/6.webp","selected": true},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/7.jpg","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Crystal_White/7.webp","selected": true},
                 ]
             },
             'Victory Blue': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/6.jpg","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/6.webp","selected": true},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/7.jpg","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Victory_Blue/7.webp","selected": true},
                 ]
             },
             'Shooting Green': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/5.jpg","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/5.webp","selected": true},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/7.jpg","selected": true},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/sport_rwd/Shooting_Green/7.webp","selected": true},
                 ]
             }            
           }
@@ -185,140 +185,140 @@ const imagesByColor =  [
             'Phantom Black': {
                 // Colores interiores disponibles para este exterior
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/6.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/5.webp","selected": false},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/7.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/7.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Phantom_Black/5.webp","selected": false},
                 ]
             },
             'Tech Grey': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/6.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/5.webp","selected": false},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/7.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/7.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Tech_Grey/5.webp","selected": false},
                 ]
             },
             'Crystal White': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/5.webp","selected": false},
                 ],                
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/6.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/5.webp","selected": false},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/7.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/7.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Crystal_White/5.webp","selected": false},
                 ]
             },
             'Victory Blue': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/6.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/5.webp","selected": false},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/7.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/7.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/5.webp","selected": false},
                 ]
             },              
             'Yuguang Orange': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/6.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Yuguang_Orange/5.webp","selected": false},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/7.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/7.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Victory_Blue/5.webp","selected": false},
                 ]
             },
             'Shooting Green': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/4.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/6.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/5.webp","selected": false},
                 ],
                 'Grey & Orange': [
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/3.png","selected": false},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/7.jpg","selected": true},
-                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/3.webp","selected": false},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/7.webp","selected": true},
+                    {"src":"assets/images/configurador/001/flagship_awd/Shooting_Green/5.webp","selected": false},
                 ]
             }
           }
@@ -335,66 +335,66 @@ const imagesByColor =  [
             'Mist Grey': {
                 // Colores interiores disponibles para este exterior
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/3.png","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/3.webp","selected": false},
                     {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/3.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/7.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/3.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/6.webp","selected": true},
+                    {"src":"assets/images/configurador/x/premium_rwd/Mist_Grey/7.webp","selected": false},
                 ]
             },
             'Crystal White': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/3.png","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/3.webp","selected": false},
                     {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/3.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/5.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/6.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/3.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/5.webp","selected": true},
+                    {"src":"assets/images/configurador/x/premium_rwd/Crystal_White/6.webp","selected": false},
                 ]
             },
             'Palace Beige': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/3.png","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/3.webp","selected": false},
                     {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/5.webp","selected": false},
                 ],                
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/3.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/7.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/3.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/6.webp","selected": true},
+                    {"src":"assets/images/configurador/x/premium_rwd/Palace_Beige/7.webp","selected": false},
                 ]
             },
             'Pine Green': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/3.png","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/3.webp","selected": false},
                     {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/3.png","selected": false},
-                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/7.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/3.webp","selected": false},
+                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/6.webp","selected": true},
+                    {"src":"assets/images/configurador/x/premium_rwd/Pine_Green/7.webp","selected": false},
                 ]
             }        
           }
@@ -406,82 +406,82 @@ const imagesByColor =  [
             'Mist Grey': {
                 // Colores interiores disponibles para este exterior
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/3.png","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/3.webp","selected": false},
                     {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/3.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/7.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/3.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/6.webp","selected": true},
+                    {"src":"assets/images/configurador/x/flagship_awd/Mist_Grey/7.webp","selected": false},
                 ]
             },
             'Crystal White': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/3.png","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/3.webp","selected": false},
                     {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/3.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/7.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/3.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/6.webp","selected": true},
+                    {"src":"assets/images/configurador/x/flagship_awd/Crystal_White/7.webp","selected": false},
                 ]
             },
             'Palace Beige': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/3.png","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/3.webp","selected": false},
                     {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/5.webp","selected": false},
                 ],                
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/3.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/7.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/3.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/6.webp","selected": true},
+                    {"src":"assets/images/configurador/x/flagship_awd/Palace_Beige/7.webp","selected": false},
                 ]
             },
             'Pine Green': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/3.png","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/3.webp","selected": false},
                     {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/3.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/7.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/3.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/6.webp","selected": true},
+                    {"src":"assets/images/configurador/x/flagship_awd/Pine_Green/7.webp","selected": false},
                 ]
             },
             'Onyx Black': {
                 'Charcoal Black & Stone Grey': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/3.png","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/3.webp","selected": false},
                     {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/4.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/5.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/5.webp","selected": false},
                 ],
                 'Midnight Blue & Polar White': [
-                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/1.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/2.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/3.png","selected": false},
-                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/6.jpg","selected": true},
-                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/7.jpg","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/1.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/2.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/3.webp","selected": false},
+                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/6.webp","selected": true},
+                    {"src":"assets/images/configurador/x/flagship_awd/Onyx_Black/7.webp","selected": false},
                 ]
             }
           }
@@ -496,60 +496,60 @@ const imagesByColor =  [
             //     "colores": {
             //         'Onyx Black':{
             //             'Black PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/2.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/3.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/2.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/3.webp","selected": true},
             //             ],
             //             'Black & Grey PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/2.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/4.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/2.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/4.webp","selected": true},
             //             ],
             //         },
             //         'Forest Green':{
             //             'Black PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/2.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/3.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/2.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/3.webp","selected": true},
             //             ],
             //             'Black & Grey PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/2.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/4.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/2.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/4.webp","selected": true},
             //             ]
             //         },
             //         'Tech Grey':{
             //             'Black PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/2.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/3.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/2.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/3.webp","selected": true},
             //             ],
             //             'Black & Grey PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/2.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/4.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/2.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/4.webp","selected": true},
             //             ]
             //         },
             //         'Crystal White':{
             //             'Black PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/2.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/2.webp","selected": true},
             //             ],
             //             'Black & Grey PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/3.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/3.webp","selected": true},
             //             ]
             //         },
             //         'Brook Blue/ Silver Roof':{
             //             'Black PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/2.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/3.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/2.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/3.webp","selected": true},
             //             ],
             //             'Black & Grey PU': [
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/1.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/2.png","selected": false},
-            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/4.jpg","selected": true},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/1.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/2.webp","selected": false},
+            //                 {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/4.webp","selected": true},
             //             ]
             //         }
             //     }
@@ -559,58 +559,58 @@ const imagesByColor =  [
                 "colores": {
                     'Onyx Black':{
                         'Black PU': [
-                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/3.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/4.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/3.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/4.webp","selected": true},
                         ],
                         'Black & Grey PU': [
-                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/3.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/5.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/3.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Onyx_Black/5.webp","selected": true},
                         ],
                     },
                     'Forest Green':{
                         'Black PU': [
-                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/3.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/4.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/3.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/4.webp","selected": true},
                         ],
                         'Black & Grey PU': [
-                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/3.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/5.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/3.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Forest_Green/5.webp","selected": true},
                         ]
                     },
                     'Tech Grey':{
                         'Black PU': [
-                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/3.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/4.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/3.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/4.webp","selected": true},
                         ],
                         'Black & Grey PU': [
-                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/3.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/5.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/3.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Tech_Grey/5.webp","selected": true},
                         ]
                     },
                     'Crystal White':{
                         'Black PU': [
-                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/3.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/4.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/3.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/4.webp","selected": true},
                         ],
                         'Black & Grey PU': [
-                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/3.png","selected": false},
-                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/5.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/3.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/rdw_premium/Crystal_White/5.webp","selected": true},
                         ]
                     }
                 }
@@ -620,60 +620,60 @@ const imagesByColor =  [
                 "colores": {
                     'Onyx Black':{
                         'Black PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/3.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/3.webp","selected": true},
                         ],
                         'Black & Grey PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/4.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Onyx_Black/4.webp","selected": true},
                         ],
                     },
                     'Forest Green':{
                         'Black PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/3.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/3.webp","selected": true},
                         ],
                         'Black & Grey PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/4.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Forest_Green/4.webp","selected": true},
                         ]
                     },
                     'Tech Grey':{
                         'Black PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/3.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/3.webp","selected": true},
                         ],
                         'Black & Grey PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/4.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Tech_Grey/4.webp","selected": true},
                         ]
                     },
                     'Crystal White':{
                         'Black PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/2.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/2.webp","selected": true},
                         ],
                         'Black & Grey PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/3.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Crystal_White/3.webp","selected": true},
                         ]
                     },
                     'Brook Blue/ Silver Roof':{
                         'Black PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/3.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/3.webp","selected": true},
                         ],
                         'Black & Grey PU': [
-                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/1.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/2.png","selected": false},
-                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/4.jpg","selected": true},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/1.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/2.webp","selected": false},
+                            {"src":"assets/images/configurador/7x/awd_flagship/Brook_Blue_Silver_Roof/4.webp","selected": true},
                         ]
                     }
                 }
@@ -691,22 +691,22 @@ var modelsColors = [
             {
                 "version": "Sport RWD",
                 "colores": [
-                    { value: 'Phantom Black', image: 'assets/images/configurador/colores/exterior/Phantom_Black.png' },
-                    { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/Tech_Grey.png' },
-                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/Crystal_White.png' },
-                    { value: 'Victory Blue', image: 'assets/images/configurador/colores/exterior/Victory_Blue.png' },
-                    { value: 'Shooting Green', image: 'assets/images/configurador/colores/exterior/Shooting_Green.png' },
+                    { value: 'Phantom Black', image: 'assets/images/configurador/colores/exterior/Phantom_Black.webp' },
+                    { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/Tech_Grey.webp' },
+                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/Crystal_White.webp' },
+                    { value: 'Victory Blue', image: 'assets/images/configurador/colores/exterior/Victory_Blue.webp' },
+                    { value: 'Shooting Green', image: 'assets/images/configurador/colores/exterior/Shooting_Green.webp' },
                 ]
             },
             {
                 "version": "Flagship AWD",
                 "colores": [
-                    { value: 'Phantom Black', image: 'assets/images/configurador/colores/exterior/Phantom_Black.png' },
-                    { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/Tech_Grey.png' },
-                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/Crystal_White.png' },
-                    { value: 'Victory Blue', image: 'assets/images/configurador/colores/exterior/Victory_Blue.png' },
-                    { value: 'Yuguang Orange', image: 'assets/images/configurador/colores/exterior/Yuguang_Orange.png' },
-                    { value: 'Shooting Green', image: 'assets/images/configurador/colores/exterior/Shooting_Green.png' },
+                    { value: 'Phantom Black', image: 'assets/images/configurador/colores/exterior/Phantom_Black.webp' },
+                    { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/Tech_Grey.webp' },
+                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/Crystal_White.webp' },
+                    { value: 'Victory Blue', image: 'assets/images/configurador/colores/exterior/Victory_Blue.webp' },
+                    { value: 'Yuguang Orange', image: 'assets/images/configurador/colores/exterior/Yuguang_Orange.webp' },
+                    { value: 'Shooting Green', image: 'assets/images/configurador/colores/exterior/Shooting_Green.webp' },
                 ]
             }
         ]
@@ -717,20 +717,20 @@ var modelsColors = [
             {
                 "version": "Premium RWD",
                 "colores": [
-                    { value: 'Mist Grey', image: 'assets/images/configurador/colores/exterior/Mist_Grey.png' },
-                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/Crystal_White.png' },
-                    { value: 'Palace Beige', image: 'assets/images/configurador/colores/exterior/Palace_Beige.png' },
-                    { value: 'Pine Green', image: 'assets/images/configurador/colores/exterior/Pine_Green.png' },
+                    { value: 'Mist Grey', image: 'assets/images/configurador/colores/exterior/Mist_Grey.webp' },
+                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/Crystal_White.webp' },
+                    { value: 'Palace Beige', image: 'assets/images/configurador/colores/exterior/Palace_Beige.webp' },
+                    { value: 'Pine Green', image: 'assets/images/configurador/colores/exterior/Pine_Green.webp' },
                 ]
             },
             {
                 "version": "Flagship AWD",
                 "colores": [
-                    { value: 'Mist Grey', image: 'assets/images/configurador/colores/exterior/Mist_Grey.png' },
-                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/Crystal_White.png' },
-                    { value: 'Palace Beige', image: 'assets/images/configurador/colores/exterior/Palace_Beige.png' },
-                    { value: 'Pine Green', image: 'assets/images/configurador/colores/exterior/Pine_Green.png' },
-                    { value: 'Onyx Black', image: 'assets/images/configurador/colores/exterior/Onyx_Black.png' },
+                    { value: 'Mist Grey', image: 'assets/images/configurador/colores/exterior/Mist_Grey.webp' },
+                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/Crystal_White.webp' },
+                    { value: 'Palace Beige', image: 'assets/images/configurador/colores/exterior/Palace_Beige.webp' },
+                    { value: 'Pine Green', image: 'assets/images/configurador/colores/exterior/Pine_Green.webp' },
+                    { value: 'Onyx Black', image: 'assets/images/configurador/colores/exterior/Onyx_Black.webp' },
                 ]
             }
         ]
@@ -741,30 +741,30 @@ var modelsColors = [
             // {
             //     "version": "AWD Flagship",
             //     "colores": [
-            //         { value: 'Onyx Black', image: 'assets/images/configurador/colores/exterior/7x_Onyx_Black.png' },
-            //         { value: 'Forest Green', image: 'assets/images/configurador/colores/exterior/7x_Forest_Green.png' },
-            //         { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/7x_Tech_Grey.png' },
-            //         { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/7x_Crystal_White.png' },
-            //         { value: 'Brook Blue/ Silver Roof', image: 'assets/images/configurador/colores/exterior/7x_Brook_Blue_Silver_Roof.png' },
+            //         { value: 'Onyx Black', image: 'assets/images/configurador/colores/exterior/7x_Onyx_Black.webp' },
+            //         { value: 'Forest Green', image: 'assets/images/configurador/colores/exterior/7x_Forest_Green.webp' },
+            //         { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/7x_Tech_Grey.webp' },
+            //         { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/7x_Crystal_White.webp' },
+            //         { value: 'Brook Blue/ Silver Roof', image: 'assets/images/configurador/colores/exterior/7x_Brook_Blue_Silver_Roof.webp' },
             //     ]
             // },
             {
                 "version": "Sport RWD",
                 "colores": [
-                    { value: 'Onyx Black', image: 'assets/images/configurador/colores/exterior/7x_Onyx_Black.png' },
-                    { value: 'Forest Green', image: 'assets/images/configurador/colores/exterior/7x_Forest_Green.png' },
-                    { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/7x_Tech_Grey.png' },
-                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/7x_Crystal_White.png' },
+                    { value: 'Onyx Black', image: 'assets/images/configurador/colores/exterior/7x_Onyx_Black.webp' },
+                    { value: 'Forest Green', image: 'assets/images/configurador/colores/exterior/7x_Forest_Green.webp' },
+                    { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/7x_Tech_Grey.webp' },
+                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/7x_Crystal_White.webp' },
                 ]
             },
             {
                 "version": "Flagship AWD",
                 "colores": [
-                    { value: 'Onyx Black', image: 'assets/images/configurador/colores/exterior/7x_Onyx_Black.png' },
-                    { value: 'Forest Green', image: 'assets/images/configurador/colores/exterior/7x_Forest_Green.png' },
-                    { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/7x_Tech_Grey.png' },
-                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/7x_Crystal_White.png' },
-                    { value: 'Brook Blue/ Silver Roof', image: 'assets/images/configurador/colores/exterior/7x_Brook_Blue_Silver_Roof.png' },
+                    { value: 'Onyx Black', image: 'assets/images/configurador/colores/exterior/7x_Onyx_Black.webp' },
+                    { value: 'Forest Green', image: 'assets/images/configurador/colores/exterior/7x_Forest_Green.webp' },
+                    { value: 'Tech Grey', image: 'assets/images/configurador/colores/exterior/7x_Tech_Grey.webp' },
+                    { value: 'Crystal White', image: 'assets/images/configurador/colores/exterior/7x_Crystal_White.webp' },
+                    { value: 'Brook Blue/ Silver Roof', image: 'assets/images/configurador/colores/exterior/7x_Brook_Blue_Silver_Roof.webp' },
                 ]
             },
         ]
@@ -832,7 +832,7 @@ const modelsInfo = [
             //         {
             //             titulo: "Rines de aluminio",
             //             description: "Rin Forjado de 21\"",
-            //             imageUrl: "assets/images/configurador/7x/awd_flagship/accesorios/rines.png"
+            //             imageUrl: "assets/images/configurador/7x/awd_flagship/accesorios/rines.webp"
             //         }
             //     ]
             // },
@@ -852,7 +852,7 @@ const modelsInfo = [
                     {
                         titulo: "Rines de aluminio",
                         description: "Rin Forjado de 21\"",
-                        imageUrl: "assets/images/configurador/7x/awd_flagship/accesorios/rines.png"
+                        imageUrl: "assets/images/configurador/7x/awd_flagship/accesorios/rines.webp"
                     }
                 ]
             }
@@ -956,11 +956,11 @@ const interiorColors = [
         "colores": [
             {
                 "color": "Black PU",
-                "imageUrl": "assets/images/configurador/colores/interior/7x_Black_PU.png"
+                "imageUrl": "assets/images/configurador/colores/interior/7x_Black_PU.webp"
             },
             {
                 "color": "Black & Grey PU",
-                "imageUrl": "assets/images/configurador/colores/interior/7x_Black_Grey_PU.png"
+                "imageUrl": "assets/images/configurador/colores/interior/7x_Black_Grey_PU.webp"
             }
         ]
     }

@@ -2,8 +2,26 @@
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}" dir="ltr">
 
 <head>
+    <!-- [CWV] Terceros diferidos: gtag.js (GA4), GTM y Meta Pixel se descargan en la primera
+         interaccion o 5 s despues de load. Las llamadas de abajo quedan en cola. -->
+    <script>
+        (function (w, d) {
+            var done = false;
+            function add(src) { var s = d.createElement('script'); s.async = true; s.src = src; d.head.appendChild(s); }
+            function load() {
+                if (done) { return; }
+                done = true;
+                add('https://www.googletagmanager.com/gtag/js?id=G-4RSVFW3VW3');
+                add('https://www.googletagmanager.com/gtm.js?id=GTM-MLVWDNML');
+                add('https://connect.facebook.net/en_US/fbevents.js');
+            }
+            ['scroll', 'pointerdown', 'touchstart', 'keydown', 'mousemove'].forEach(function (ev) {
+                w.addEventListener(ev, load, { once: true, passive: true });
+            });
+            w.addEventListener('load', function () { setTimeout(load, 5000); });
+        })(window, document);
+    </script>
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4RSVFW3VW3"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
@@ -12,31 +30,21 @@
         gtag('config', 'G-4RSVFW3VW3');
     </script>
     <meta charset="utf-8">
-    <!-- Google Tag Manager -->
+    <!-- Google Tag Manager (gtm.js lo descarga el cargador diferido) -->
     <script>
-        (function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-MLVWDNML');
+        window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
     </script>
     <!-- End Google Tag Manager -->
-    <!-- Meta Pixel Code -->
+    <!-- Meta Pixel Code (fbevents.js lo descarga el cargador diferido) -->
     <script>
-        !function (f, b, e, v, n, t, s) {
-            if (f.fbq) return; n = f.fbq = function () {
+        !function (f) {
+            if (f.fbq) return; var n = f.fbq = function () {
                 n.callMethod ?
                 n.callMethod.apply(n, arguments) : n.queue.push(arguments)
             };
             if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-            n.queue = []; t = b.createElement(e); t.async = !0;
-            t.src = v; s = b.getElementsByTagName(e)[0];
-            s.parentNode.insertBefore(t, s)
-        }(window, document, 'script',
-            'https://connect.facebook.net/en_US/fbevents.js');
+            n.queue = [];
+        }(window);
         fbq('init', '976393137859693');
         fbq('track', 'PageView');
     </script>
@@ -559,8 +567,8 @@
                                             _g-value="Premium connected gratis por 3 años">
                                             <div data-v-cfdf3679="" class="van-image van-image--round img"
                                                 style="overflow: hidden; border-radius: 2px;"><img alt="" class="van-image__img"
-                                                    data-src="assets/images/configurador/accesorios/saber_mas.png"
-                                                    src="assets/images/configurador/accesorios/saber_mas.png"
+                                                    data-src="assets/images/configurador/accesorios/saber_mas.webp"
+                                                    src="assets/images/configurador/accesorios/saber_mas.webp"
                                                     lazy="loaded" style="object-fit: cover;"></div>
                                             <div data-v-cfdf3679="" class="three_left flex_con">
                                                 <div data-v-cfdf3679="" class="three_left_title change_en">Premium connected gratis por 3 años
@@ -587,7 +595,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 1" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas1.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 1" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas1.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Entretenimiento y transmisión incluidos</div>
@@ -599,7 +607,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas2.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas2.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Servicios conectados premium</div>
@@ -623,7 +631,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas4.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas4.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Asistente inteligente</div>
@@ -635,7 +643,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas4.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas4.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Movilidad inteligente para vehículos eléctricos</div>
@@ -648,7 +656,7 @@
                                             <div class="swiper-slide">
                                                 <div class="care_one flex-wrap">
                                                     <div class="van-image img">
-                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas5.png" style="object-fit: cover;">
+                                                        <img alt="Imagen 2" class="van-image__img" src="assets/images/configurador/accesorios/saber_mas5.webp" style="object-fit: cover;">
                                                     </div>
                                                     <div class="care_one_right">
                                                         <div class="title">Conectividad estándar</div>
@@ -952,7 +960,7 @@
                                             <div data-v-df39d596="" class="desc">
                                                 <div data-v-df39d596="" class="desc-title">ZEEKR 001</div>
                                             </div><img data-v-df39d596="" class="img-icon"
-                                                src="https://conf.zeekr.com.mx/_nuxt/model-001._CgANNYr.png" alt="ZEEKR 001">
+                                                src="{{ URL::asset('assets/images/configurador/modelos/model-001.webp') }}" style="aspect-ratio: auto 794 / 528" alt="ZEEKR 001">{{-- [CWV] local WebP 27 KB (antes 111 KB externo) y proporcion reservada --}}
                                         </div>
                                     </div>
                                     <div data-v-df39d596="" class="img-wrap">
@@ -960,7 +968,7 @@
                                             <div data-v-df39d596="" class="desc">
                                                 <div data-v-df39d596="" class="desc-title">ZEEKR X</div>
                                             </div><img data-v-df39d596="" class="img-icon"
-                                                src="https://conf.zeekr.com.mx/_nuxt/model-x.m78m1D4I.png" alt="ZEEKR X">
+                                                src="{{ URL::asset('assets/images/configurador/modelos/model-x.webp') }}" style="aspect-ratio: auto 754 / 501" alt="ZEEKR X">{{-- [CWV] local WebP 23 KB (antes 153 KB externo) --}}
                                         </div>
                                     </div>
                                     <div data-v-df39d596="" class="img-wrap">
@@ -968,7 +976,7 @@
                                             <div data-v-df39d596="" class="desc">
                                                 <div data-v-df39d596="" class="desc-title">ZEEKR 7X</div>
                                             </div><img data-v-df39d596="" class="img-icon"
-                                                src="https://conf.zeekr.com.mx/_nuxt/model-7x.CzZGg5IZ.jpg" alt="ZEEKR 7X">
+                                                src="{{ URL::asset('assets/images/configurador/modelos/model-7x.webp') }}" style="aspect-ratio: auto 834 / 469" alt="ZEEKR 7X">{{-- [CWV] local WebP 29 KB (antes 724 KB externo, 5419 px de ancho) --}}
                                         </div>
                                     </div>
                                 </div>

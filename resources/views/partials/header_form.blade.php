@@ -1,7 +1,7 @@
 <div class="click-closed"></div>
 <div id="menu-hover-area"></div>
 <!--/ Nav Star /-->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>{{-- [CWV] defer: bloqueaba el pintado de toda la pagina; solo se usa por data-bs-* --}}
 <style>
     .nav-link {
         color: white !important;
