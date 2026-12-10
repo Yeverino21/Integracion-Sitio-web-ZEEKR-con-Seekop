@@ -98,7 +98,12 @@
   //   }
 
   function gtag_report_conversion(url) {
+    // [CWV] Redirige UNA sola vez: cuando Google Ads confirma la conversion o, si gtag.js
+    // no carga (bloqueador de anuncios, red lenta), a los 1.5 s. Antes el boton se quedaba muerto.
+    var redirigido = false;
     var callback = function () {
+        if (redirigido) { return; }
+        redirigido = true;
         if (typeof url !== 'undefined' && url) {
           window.location = url;
           //window.open(url, '_blank'); // Abrimos solo una vez
@@ -106,13 +111,13 @@
     };
 
     if (typeof gtag !== 'undefined') {
+        if (window.__loadThirdParty) { window.__loadThirdParty(); }
         gtag('event', 'conversion', {
             'send_to': 'AW-16726835858/OuIuCOeysZwaEJKF_ac-',
-            'event_callback': callback
+            'event_callback': callback,
+            'event_timeout': 1500
         });
-
-        // Si después de 3 segundos no se ejecutó el callback, lo hacemos manualmente
-        //setTimeout(callback, 3000);
+        setTimeout(callback, 1500);
     } else {
         console.warn("gtag no está definido, redirigiendo de inmediato...");
         callback();
