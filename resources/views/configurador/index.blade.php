@@ -134,6 +134,12 @@
                 transform: rotate(360deg);
             }
         }
+
+        /* Panel "Seleccionar modelo": el JS le pone 471px fijos (medida de escritorio);
+           en celular se salia de la pantalla y cortaba texto y fotos. */
+        #modal_model {
+            max-width: 100vw;
+        }
     </style>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -500,9 +506,10 @@
                                 <div data-v-84b24796="" class="product-option-3">
                                     <div data-v-84b24796="" class="img _g-button-Z001S001 img_active" fit="contain" _g-value="Body Colour">
                                         <div data-v-84b24796="" class="van-image van-image--round img_img">
-                                            <img alt="" class="van-image__img"
-                                                data-src=""
-                                                src=""
+                                            {{-- Imagen inicial = color por defecto (ZEEKR 001 Phantom Black); antes src="" mostraba imagen rota --}}
+                                            <img alt="Body Colour" class="van-image__img"
+                                                data-src="assets/images/configurador/001/flagship_awd/accesorios/Body_Colour.png"
+                                                src="assets/images/configurador/001/flagship_awd/accesorios/Body_Colour.png"
                                                 lazy="loaded" style="object-fit: contain;">
                                         </div>
                                     </div>
